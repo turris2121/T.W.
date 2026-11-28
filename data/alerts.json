@@ -14,16 +14,16 @@
       "url": "https://www.tsunami.gov/events/PHEB/2026/11/28/26332000/1/WEGM42/WEGM42.txt"
     },
     {
-      "id": "noaa:urn:uuid:f2d70e01-fa6a-463c-8844-06a45fb9ed69:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:459a5a96-d9a6-4824-a10f-a644720526ac:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "105 miles NW of San Diego, California",
-      "mag": 4.6,
-      "lat": 33.802,
-      "lon": -118.459,
-      "time": "2026-11-28T19:45:13Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/28/tp89cx/1/WEAK53/WEAK53.txt"
+      "region": "110 miles NW of San Diego, California",
+      "mag": 4.1,
+      "lat": 33.842,
+      "lon": -118.453,
+      "time": "2026-11-28T22:12:11Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/28/tp8g5n/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -179,13 +179,13 @@
       "title": "Green flood alert in Italy",
       "name": "",
       "country": "Italy",
-      "lat": 40.8358846,
-      "lon": 14.2487679,
+      "lat": 41.492925,
+      "lon": 14.590729,
       "time": "2026-10-10T07:04:44Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104220",
       "current": true,
       "eventid": "1104220",
-      "episodeid": "25"
+      "episodeid": "26"
     },
     {
       "id": "gdacs:FL1104216",
@@ -859,5 +859,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-28T20:25:41Z"
+  "updated": "2026-11-28T22:29:55Z"
 }
