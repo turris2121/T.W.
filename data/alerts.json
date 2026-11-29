@@ -14,16 +14,16 @@
       "url": "https://www.tsunami.gov/events/PHEB/2026/11/28/26332000/1/WEGM42/WEGM42.txt"
     },
     {
-      "id": "noaa:urn:uuid:459a5a96-d9a6-4824-a10f-a644720526ac:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:b1a192a5-238d-4bab-9b66-88c386628706:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
       "region": "110 miles NW of San Diego, California",
-      "mag": 4.1,
-      "lat": 33.842,
-      "lon": -118.453,
-      "time": "2026-11-28T22:12:11Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/28/tp8g5n/1/WEAK53/WEAK53.txt"
+      "mag": 4.2,
+      "lat": 33.848,
+      "lon": -118.454,
+      "time": "2026-11-29T04:11:48Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/29/tp8wuz/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -827,5 +827,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-29T01:48:22Z"
+  "updated": "2026-11-29T04:38:40Z"
 }
