@@ -170,6 +170,22 @@
       "current": true,
       "eventid": "1104220",
       "episodeid": "26"
+    },
+    {
+      "id": "gdacs:FL1104216",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Brazil",
+      "name": "",
+      "country": "Brazil",
+      "lat": -19.5852564,
+      "lon": -54.4794731,
+      "time": "2026-10-09T06:06:33Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
+      "current": true,
+      "eventid": "1104216",
+      "episodeid": "21"
     }
   ],
   "volcanoes": [
@@ -826,9 +842,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia"
     }
   ],
-  "feed_errors": [
-    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
-  ],
-  "updated": "2026-11-29T07:43:54Z"
+  "feed_errors": [],
+  "updated": "2026-11-29T08:34:23Z"
 }
