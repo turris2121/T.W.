@@ -60,22 +60,6 @@
       "episodeid": "3"
     },
     {
-      "id": "gdacs:FL1104297",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Thailand",
-      "name": "",
-      "country": "Thailand",
-      "lat": 6.8790221,
-      "lon": 100.5498542,
-      "time": "2026-11-23T13:55:00Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-      "current": true,
-      "eventid": "1104297",
-      "episodeid": "2"
-    },
-    {
       "id": "gdacs:FL1104290",
       "type": "FL",
       "kind": "Flood",
@@ -186,22 +170,6 @@
       "current": true,
       "eventid": "1104220",
       "episodeid": "26"
-    },
-    {
-      "id": "gdacs:FL1104216",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Brazil",
-      "name": "",
-      "country": "Brazil",
-      "lat": -19.5687682,
-      "lon": -40.1721991,
-      "time": "2026-10-09T06:06:33Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-      "current": true,
-      "eventid": "1104216",
-      "episodeid": "20"
     }
   ],
   "volcanoes": [
@@ -859,5 +827,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-28T22:29:55Z"
+  "updated": "2026-11-29T01:48:22Z"
 }
