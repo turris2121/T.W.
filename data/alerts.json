@@ -92,22 +92,6 @@
       "episodeid": "5"
     },
     {
-      "id": "gdacs:FL1104286",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in South Africa",
-      "name": "",
-      "country": "South Africa",
-      "lat": -26.004472,
-      "lon": 28.0042447,
-      "time": "2026-11-17T07:24:32Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104286",
-      "current": true,
-      "eventid": "1104286",
-      "episodeid": "2"
-    },
-    {
       "id": "gdacs:FL1104285",
       "type": "FL",
       "kind": "Flood",
@@ -122,22 +106,6 @@
       "current": true,
       "eventid": "1104285",
       "episodeid": "4"
-    },
-    {
-      "id": "gdacs:FL1104270",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in France",
-      "name": "",
-      "country": "France",
-      "lat": 43.1202573,
-      "lon": 6.1301614,
-      "time": "2026-11-06T11:36:58Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104270",
-      "current": true,
-      "eventid": "1104270",
-      "episodeid": "9"
     },
     {
       "id": "gdacs:FL1104259",
@@ -848,5 +816,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-29T16:33:43Z"
+  "updated": "2026-11-30T01:29:35Z"
 }
