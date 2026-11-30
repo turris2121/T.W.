@@ -1,29 +1,30 @@
 {
-  "official_tsunami": [],
+  "official_tsunami": [
+    {
+      "id": "noaa:urn:uuid:9c9ef975-412b-4e05-b7d1-984f61b6eea1:Tsunami Message Number 1",
+      "center": "NTWC (US National Tsunami Warning Center)",
+      "bulletin": "Tsunami Message Number 1",
+      "category": "Warning",
+      "region": "65 miles SE of Buldir I., Alaska",
+      "mag": 7.5,
+      "lat": 51.623,
+      "lon": 176.986,
+      "time": "2026-11-30T03:14:19Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/1/WEAK51/WEAK51.txt"
+    }
+  ],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:585e4f0b-3df7-48ca-9b67-5f8839c672b0:TSUNAMI INFORMATION STATEMENT NUMBER   1",
+      "id": "noaa:urn:uuid:8eb8ef3d-01bf-4182-ac89-522bdf05a4d6:TSUNAMI INFORMATION STATEMENT NUMBER   1",
       "center": "PTWC (Pacific Tsunami Warning Center)",
       "bulletin": "TSUNAMI INFORMATION STATEMENT NUMBER 1",
       "category": "Information",
-      "region": "NEAR THE EAST COAST OF KAMCHATKA  RUSSIA",
-      "mag": 6.7,
-      "lat": 53.636,
-      "lon": 158.241,
-      "time": "2026-11-28T13:36:06Z",
-      "url": "https://www.tsunami.gov/events/PHEB/2026/11/28/26332000/1/WEGM42/WEGM42.txt"
-    },
-    {
-      "id": "noaa:urn:uuid:b1a192a5-238d-4bab-9b66-88c386628706:Tsunami Information Statement Number 1",
-      "center": "NTWC (US National Tsunami Warning Center)",
-      "bulletin": "Tsunami Information Statement Number 1",
-      "category": "Information",
-      "region": "110 miles NW of San Diego, California",
-      "mag": 4.2,
-      "lat": 33.848,
-      "lon": -118.454,
-      "time": "2026-11-29T04:11:48Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/29/tp8wuz/1/WEAK53/WEAK53.txt"
+      "region": "RAT ISLANDS  ALEUTIAN ISLANDS  ALASKA",
+      "mag": 7.5,
+      "lat": 51.623,
+      "lon": 176.986,
+      "time": "2026-11-30T03:21:49Z",
+      "url": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334000/1/WEGM42/WEGM42.txt"
     }
   ],
   "gdacs": [
@@ -815,6 +816,9 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-11-30T01:29:35Z"
+  "feed_errors": [
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  ],
+  "updated": "2026-11-30T03:42:13Z"
 }
