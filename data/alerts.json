@@ -2,16 +2,28 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:2d8a35c3-48e9-4222-a1f1-989a85e6cc36:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:04480cc5-4e9c-4147-9e77-f15d319a5128:TSUNAMI INFORMATION STATEMENT NUMBER   1",
+      "center": "PTWC (Pacific Tsunami Warning Center)",
+      "bulletin": "TSUNAMI INFORMATION STATEMENT NUMBER 1",
+      "category": "Information",
+      "region": "CHIAPAS  MEXICO",
+      "mag": 6.8,
+      "lat": 16.367,
+      "lon": -93.758,
+      "time": "2026-11-30T13:45:59Z",
+      "url": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334002/1/WEGM42/WEGM42.txt"
+    },
+    {
+      "id": "noaa:urn:uuid:87249fe4-940c-4566-b679-41bc96d3453a:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "80 miles SE of Buldir I., Alaska",
-      "mag": 5.2,
-      "lat": 51.487,
-      "lon": 177.175,
-      "time": "2026-11-30T13:01:54Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpbfsz/1/WEAK53/WEAK53.txt"
+      "region": "in Chiapas, Mexico",
+      "mag": 6.8,
+      "lat": 16.4,
+      "lon": -93.8,
+      "time": "2026-11-30T13:46:42Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpbhs0/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -852,5 +864,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-30T13:16:48Z"
+  "updated": "2026-11-30T14:38:28Z"
 }
