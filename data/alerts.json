@@ -2,19 +2,35 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:dd38ecf9-f703-4514-8220-4d43228017d7:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:8f36efd1-63da-494d-bb28-65f50b4a07eb:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "105 miles SW of Buldir I., Alaska",
-      "mag": 5.5,
-      "lat": 50.798,
-      "lon": 175.409,
-      "time": "2026-11-30T05:30:14Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpauwe/1/WEAK53/WEAK53.txt"
+      "region": "65 miles E of Buldir I., Alaska",
+      "mag": 5.7,
+      "lat": 52.242,
+      "lon": 177.386,
+      "time": "2026-11-30T07:01:08Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaz4b/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
+    {
+      "id": "gdacs:FL1104306",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Vietnam",
+      "name": "",
+      "country": "Vietnam",
+      "lat": 14.0201373,
+      "lon": 108.6354524,
+      "time": "2026-11-30T06:58:02Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
+      "current": true,
+      "eventid": "1104306",
+      "episodeid": "3"
+    },
     {
       "id": "gdacs:FL1104305",
       "type": "FL",
@@ -103,13 +119,13 @@
       "title": "Green flood alert in Peru",
       "name": "",
       "country": "Peru",
-      "lat": -3.5707875,
-      "lon": -80.4596454,
+      "lat": -5.0,
+      "lon": -78.0,
       "time": "2026-10-29T09:44:53Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104259",
       "current": true,
       "eventid": "1104259",
-      "episodeid": "12"
+      "episodeid": "13"
     },
     {
       "id": "gdacs:FL1104253",
@@ -119,13 +135,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": 1.4773227,
-      "lon": 102.110402,
+      "lat": -7.3558733,
+      "lon": 109.6600728,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "70"
+      "episodeid": "74"
     },
     {
       "id": "gdacs:FL1104220",
@@ -158,6 +174,22 @@
       "current": true,
       "eventid": "1104216",
       "episodeid": "23"
+    },
+    {
+      "id": "gdacs:FL1104167",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Ecuador",
+      "name": "",
+      "country": "Ecuador",
+      "lat": -1.5161582,
+      "lon": -80.0818751,
+      "time": "2026-09-17T10:54:34Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
+      "current": true,
+      "eventid": "1104167",
+      "episodeid": "25"
     }
   ],
   "volcanoes": [
@@ -804,5 +836,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-11-30T05:55:49Z"
+  "updated": "2026-11-30T07:05:43Z"
 }
