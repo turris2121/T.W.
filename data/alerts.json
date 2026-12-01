@@ -784,9 +784,7 @@
     }
   ],
   "feed_errors": [
-    "Volcano reports: HTTP Error 403: Forbidden",
-    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+    "Volcano reports: HTTP Error 403: Forbidden"
   ],
-  "updated": "2026-12-01T03:39:11Z"
+  "updated": "2026-12-01T05:47:30Z"
 }
