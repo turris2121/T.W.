@@ -28,22 +28,6 @@
   ],
   "gdacs": [
     {
-      "id": "gdacs:FL1104306",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Vietnam",
-      "name": "",
-      "country": "Vietnam",
-      "lat": 14.0201373,
-      "lon": 108.6354524,
-      "time": "2026-11-30T06:58:02Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-      "current": true,
-      "eventid": "1104306",
-      "episodeid": "3"
-    },
-    {
       "id": "gdacs:FL1104307",
       "type": "FL",
       "kind": "Flood",
@@ -58,6 +42,22 @@
       "current": true,
       "eventid": "1104307",
       "episodeid": "1"
+    },
+    {
+      "id": "gdacs:FL1104306",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Vietnam",
+      "name": "",
+      "country": "Vietnam",
+      "lat": 14.0201373,
+      "lon": 108.6354524,
+      "time": "2026-11-30T06:58:02Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
+      "current": true,
+      "eventid": "1104306",
+      "episodeid": "3"
     },
     {
       "id": "gdacs:FL1104305",
@@ -76,38 +76,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104303",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Bolivia",
-      "name": "",
-      "country": "Bolivia",
-      "lat": -17.4012458,
-      "lon": -66.1675681,
-      "time": "2026-11-27T08:17:15Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303",
-      "current": true,
-      "eventid": "1104303",
-      "episodeid": "2"
-    },
-    {
-      "id": "gdacs:FL1104304",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Slovenia",
-      "name": "",
-      "country": "Slovenia",
-      "lat": 45.5257647,
-      "lon": 13.5729306,
-      "time": "2026-11-28T09:35:41Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304",
-      "current": true,
-      "eventid": "1104304",
-      "episodeid": "3"
-    },
-    {
       "id": "gdacs:FL1104290",
       "type": "FL",
       "kind": "Flood",
@@ -122,22 +90,6 @@
       "current": true,
       "eventid": "1104290",
       "episodeid": "5"
-    },
-    {
-      "id": "gdacs:FL1104285",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Croatia",
-      "name": "",
-      "country": "Croatia",
-      "lat": 45.1934345,
-      "lon": 13.9150536,
-      "time": "2026-11-16T05:50:23Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285",
-      "current": true,
-      "eventid": "1104285",
-      "episodeid": "4"
     },
     {
       "id": "gdacs:FL1104259",
@@ -172,22 +124,6 @@
       "episodeid": "74"
     },
     {
-      "id": "gdacs:FL1104220",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Italy",
-      "name": "",
-      "country": "Italy",
-      "lat": 41.492925,
-      "lon": 14.590729,
-      "time": "2026-10-10T07:04:44Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104220",
-      "current": true,
-      "eventid": "1104220",
-      "episodeid": "26"
-    },
-    {
       "id": "gdacs:FL1104216",
       "type": "FL",
       "kind": "Flood",
@@ -202,22 +138,6 @@
       "current": true,
       "eventid": "1104216",
       "episodeid": "23"
-    },
-    {
-      "id": "gdacs:FL1104167",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Ecuador",
-      "name": "",
-      "country": "Ecuador",
-      "lat": -1.5161582,
-      "lon": -80.0818751,
-      "time": "2026-09-17T10:54:34Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-      "current": true,
-      "eventid": "1104167",
-      "episodeid": "25"
     }
   ],
   "volcanoes": [
@@ -863,6 +783,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-01T00:04:56Z"
+  "feed_errors": [
+    "Volcano reports: HTTP Error 403: Forbidden"
+  ],
+  "updated": "2026-12-01T01:40:35Z"
 }
