@@ -28,6 +28,22 @@
   ],
   "gdacs": [
     {
+      "id": "gdacs:FL1104308",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Lebanon",
+      "name": "",
+      "country": "Lebanon",
+      "lat": 34.4459369,
+      "lon": 35.8672569,
+      "time": "2026-12-01T08:44:12Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308",
+      "current": true,
+      "eventid": "1104308",
+      "episodeid": "1"
+    },
+    {
       "id": "gdacs:FL1104306",
       "type": "FL",
       "kind": "Flood",
@@ -60,6 +76,22 @@
       "episodeid": "1"
     },
     {
+      "id": "gdacs:FL1104309",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Australia",
+      "name": "",
+      "country": "Australia",
+      "lat": -38.3599791,
+      "lon": 144.9338501,
+      "time": "2026-12-01T08:44:51Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309",
+      "current": true,
+      "eventid": "1104309",
+      "episodeid": "1"
+    },
+    {
       "id": "gdacs:FL1104305",
       "type": "FL",
       "kind": "Flood",
@@ -74,6 +106,38 @@
       "current": true,
       "eventid": "1104305",
       "episodeid": "1"
+    },
+    {
+      "id": "gdacs:FL1104297",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Thailand",
+      "name": "",
+      "country": "Thailand",
+      "lat": 8.5311839,
+      "lon": 98.864936,
+      "time": "2026-11-23T13:55:00Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
+      "current": true,
+      "eventid": "1104297",
+      "episodeid": "5"
+    },
+    {
+      "id": "gdacs:FL1104294",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Colombia",
+      "name": "",
+      "country": "Colombia",
+      "lat": 4.0355786,
+      "lon": -75.2086642,
+      "time": "2026-11-23T07:13:16Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
+      "current": true,
+      "eventid": "1104294",
+      "episodeid": "2"
     },
     {
       "id": "gdacs:FL1104290",
@@ -115,13 +179,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -7.3558733,
-      "lon": 109.6600728,
+      "lat": 3.594492,
+      "lon": 97.6004698,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "74"
+      "episodeid": "78"
     },
     {
       "id": "gdacs:FL1104216",
@@ -131,13 +195,13 @@
       "title": "Green flood alert in Brazil",
       "name": "",
       "country": "Brazil",
-      "lat": -21.7900318,
-      "lon": -46.5647928,
+      "lat": -21.2542739,
+      "lon": -50.6440083,
       "time": "2026-10-09T06:06:33Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
       "current": true,
       "eventid": "1104216",
-      "episodeid": "24"
+      "episodeid": "25"
     }
   ],
   "volcanoes": [
@@ -786,5 +850,5 @@
   "feed_errors": [
     "Volcano reports: HTTP Error 403: Forbidden"
   ],
-  "updated": "2026-12-01T07:55:18Z"
+  "updated": "2026-12-01T10:24:14Z"
 }
