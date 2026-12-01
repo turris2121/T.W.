@@ -44,22 +44,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104306",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Vietnam",
-      "name": "",
-      "country": "Vietnam",
-      "lat": 14.0201373,
-      "lon": 108.6354524,
-      "time": "2026-11-30T06:58:02Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-      "current": true,
-      "eventid": "1104306",
-      "episodeid": "3"
-    },
-    {
       "id": "gdacs:FL1104307",
       "type": "FL",
       "kind": "Flood",
@@ -90,6 +74,22 @@
       "current": true,
       "eventid": "1104309",
       "episodeid": "1"
+    },
+    {
+      "id": "gdacs:FL1104306",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Vietnam",
+      "name": "",
+      "country": "Vietnam",
+      "lat": 14.0201373,
+      "lon": 108.6354524,
+      "time": "2026-11-30T06:58:02Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
+      "current": true,
+      "eventid": "1104306",
+      "episodeid": "3"
     },
     {
       "id": "gdacs:FL1104305",
@@ -848,5 +848,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-01T14:42:55Z"
+  "updated": "2026-12-01T20:37:32Z"
 }
