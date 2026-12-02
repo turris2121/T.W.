@@ -92,22 +92,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104305",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Argentina",
-      "name": "",
-      "country": "Argentina",
-      "lat": -30.7054363,
-      "lon": -69.1988222,
-      "time": "2026-11-29T09:07:43Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-      "current": true,
-      "eventid": "1104305",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:FL1104297",
       "type": "FL",
       "kind": "Flood",
@@ -138,22 +122,6 @@
       "current": true,
       "eventid": "1104294",
       "episodeid": "2"
-    },
-    {
-      "id": "gdacs:FL1104290",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in United States",
-      "name": "",
-      "country": "United States",
-      "lat": 44.9169861,
-      "lon": -124.0174454,
-      "time": "2026-11-20T09:07:26Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-      "current": true,
-      "eventid": "1104290",
-      "episodeid": "5"
     },
     {
       "id": "gdacs:FL1104259",
@@ -859,5 +827,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-01T23:56:38Z"
+  "updated": "2026-12-02T01:32:25Z"
 }
