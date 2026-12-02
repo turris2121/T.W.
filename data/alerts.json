@@ -504,6 +504,17 @@
   "cyclones": [],
   "health": [
     {
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela",
+      "source": "CDC",
+      "level": 2,
+      "title": "Level 2 - Yellow Fever in Venezuela",
+      "subject": "Yellow Fever in Venezuela",
+      "global": false,
+      "summary": "The Venezuelan Ministry of Health has reported cases of yellow fever in La Guaira, where vaccine was previously not recommended. Travelers to La Guaira are now recommended to get vaccinated against yellow fever.",
+      "time": "2026-12-02T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
+    },
+    {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
       "source": "CDC",
       "level": 2,
@@ -879,5 +890,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-02T16:49:14Z"
+  "updated": "2026-12-02T20:42:04Z"
 }
