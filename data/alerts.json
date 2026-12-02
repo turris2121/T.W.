@@ -14,16 +14,16 @@
       "url": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334002/1/WEGM42/WEGM42.txt"
     },
     {
-      "id": "noaa:urn:uuid:6f5692b5-3cc3-423b-9958-0272abb39a7d:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:d4001eed-8daf-4bdc-ba2a-895f846c6ae9:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "45 miles SE of Buldir I., Alaska",
-      "mag": 5.1,
-      "lat": 51.8,
-      "lon": 176.6,
-      "time": "2026-11-30T20:33:11Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpc0ol/1/WEAK53/WEAK53.txt"
+      "region": "40 miles SW of Homer, Alaska",
+      "mag": 5.3,
+      "lat": 59.253,
+      "lon": -152.349,
+      "time": "2026-12-02T03:01:57Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/02/tpedjq/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -827,5 +827,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-02T01:32:25Z"
+  "updated": "2026-12-02T03:51:50Z"
 }
