@@ -55,13 +55,13 @@
       "title": "Green flood alert in Philippines",
       "name": "",
       "country": "Philippines",
-      "lat": 14.3310366,
-      "lon": 122.4924688,
+      "lat": 14.5517604,
+      "lon": 121.1195199,
       "time": "2026-12-02T08:20:39Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
       "current": true,
       "eventid": "1104312",
-      "episodeid": "1"
+      "episodeid": "2"
     },
     {
       "id": "gdacs:FL1104306",
@@ -112,6 +112,22 @@
       "episodeid": "3"
     },
     {
+      "id": "gdacs:FL1104290",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in United States",
+      "name": "",
+      "country": "United States",
+      "lat": 34.1370552,
+      "lon": -118.8748959,
+      "time": "2026-11-20T09:07:26Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
+      "current": true,
+      "eventid": "1104290",
+      "episodeid": "6"
+    },
+    {
       "id": "gdacs:FL1104292",
       "type": "FL",
       "kind": "Flood",
@@ -151,13 +167,29 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -6.9490586,
-      "lon": 106.4491781,
+      "lat": -6.3221415,
+      "lon": 107.0182046,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "81"
+      "episodeid": "86"
+    },
+    {
+      "id": "gdacs:FL1104239",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Malaysia",
+      "name": "",
+      "country": "Malaysia",
+      "lat": 6.1355349,
+      "lon": 100.3688217,
+      "time": "2026-10-19T06:44:13Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104239",
+      "current": true,
+      "eventid": "1104239",
+      "episodeid": "9"
     },
     {
       "id": "gdacs:FL1104216",
@@ -819,6 +851,9 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-03T07:15:07Z"
+  "feed_errors": [
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  ],
+  "updated": "2026-12-03T09:56:44Z"
 }
