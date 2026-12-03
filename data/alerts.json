@@ -2,16 +2,16 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:4169f15b-bd28-491a-b65c-48a38d8745b5:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:a82b51ba-df64-4081-b266-bcc8de98c084:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "35 miles SE of Amchitka, Alaska",
-      "mag": 5.6,
-      "lat": 51.115,
-      "lon": 179.591,
-      "time": "2026-12-03T11:03:09Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/03/tpgujp/1/WEAK53/WEAK53.txt"
+      "region": "110 miles NW of San Diego, California",
+      "mag": 4.0,
+      "lat": 33.8,
+      "lon": -118.5,
+      "time": "2026-12-03T20:11:49Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/03/tphjtp/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -15896,5 +15896,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-03T16:36:23Z"
+  "updated": "2026-12-03T20:38:15Z"
 }
