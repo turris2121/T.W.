@@ -80,54 +80,6 @@
       "episodeid": "3"
     },
     {
-      "id": "gdacs:FL1104307",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Libya",
-      "name": "",
-      "country": "Libya",
-      "lat": 32.8392065,
-      "lon": 13.1530745,
-      "time": "2026-11-30T07:13:56Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307",
-      "current": true,
-      "eventid": "1104307",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104309",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Australia",
-      "name": "",
-      "country": "Australia",
-      "lat": -38.3599791,
-      "lon": 144.9338501,
-      "time": "2026-12-01T08:44:51Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309",
-      "current": true,
-      "eventid": "1104309",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104311",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Paraguay",
-      "name": "",
-      "country": "Paraguay",
-      "lat": -24.25,
-      "lon": -56.5,
-      "time": "2026-12-02T08:19:22Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-      "current": true,
-      "eventid": "1104311",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:FL1104297",
       "type": "FL",
       "kind": "Flood",
@@ -867,8 +819,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [
-    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
-  ],
-  "updated": "2026-12-03T00:18:31Z"
+  "feed_errors": [],
+  "updated": "2026-12-03T02:50:34Z"
 }
