@@ -80,22 +80,6 @@
       "episodeid": "2"
     },
     {
-      "id": "gdacs:FL1104306",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Vietnam",
-      "name": "",
-      "country": "Vietnam",
-      "lat": 14.0201373,
-      "lon": 108.6354524,
-      "time": "2026-11-30T06:58:02Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-      "current": true,
-      "eventid": "1104306",
-      "episodeid": "3"
-    },
-    {
       "id": "gdacs:FL1104297",
       "type": "FL",
       "kind": "Flood",
@@ -110,22 +94,6 @@
       "current": true,
       "eventid": "1104297",
       "episodeid": "5"
-    },
-    {
-      "id": "gdacs:FL1104294",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Colombia",
-      "name": "",
-      "country": "Colombia",
-      "lat": 5.6278979,
-      "lon": -72.8268617,
-      "time": "2026-11-23T07:13:16Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-      "current": true,
-      "eventid": "1104294",
-      "episodeid": "3"
     },
     {
       "id": "gdacs:FL1104290",
@@ -206,22 +174,6 @@
       "current": true,
       "eventid": "1104239",
       "episodeid": "9"
-    },
-    {
-      "id": "gdacs:FL1104216",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Brazil",
-      "name": "",
-      "country": "Brazil",
-      "lat": -22.0534699,
-      "lon": -43.2511049,
-      "time": "2026-10-09T06:06:33Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-      "current": true,
-      "eventid": "1104216",
-      "episodeid": "26"
     }
   ],
   "volcanoes": [
@@ -15895,6 +15847,9 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-03T20:38:15Z"
+  "feed_errors": [
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+    "Forecast: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  ],
+  "updated": "2026-12-04T02:04:16Z"
 }
