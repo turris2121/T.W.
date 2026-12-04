@@ -41704,6 +41704,17 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
     },
     {
+      "id": "who:2026-DON632",
+      "source": "WHO",
+      "level": null,
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "subject": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "global": false,
+      "summary": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to ris",
+      "time": "2026-12-04T20:00:00Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+    },
+    {
       "id": "who:2026-DON631",
       "source": "WHO",
       "level": null,
@@ -41815,5 +41826,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-04T19:41:59Z"
+  "updated": "2026-12-04T21:19:39Z"
 }
