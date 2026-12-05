@@ -64,6 +64,22 @@
       "episodeid": "12"
     },
     {
+      "id": "gdacs:FL1104314",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Iraq",
+      "name": "",
+      "country": "Iraq",
+      "lat": 35.4719308,
+      "lon": 44.3953896,
+      "time": "2026-12-05T08:25:12Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314",
+      "current": true,
+      "eventid": "1104314",
+      "episodeid": "1"
+    },
+    {
       "id": "gdacs:FL1104313",
       "type": "FL",
       "kind": "Flood",
@@ -126,6 +142,22 @@
       "current": true,
       "eventid": "1104290",
       "episodeid": "7"
+    },
+    {
+      "id": "gdacs:FL1104292",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Türkiye",
+      "name": "",
+      "country": "Türkiye",
+      "lat": 36.2098928,
+      "lon": 35.9549844,
+      "time": "2026-11-21T12:32:41Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
+      "current": true,
+      "eventid": "1104292",
+      "episodeid": "4"
     },
     {
       "id": "gdacs:FL1104259",
@@ -36777,5 +36809,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-05T08:35:10Z"
+  "updated": "2026-12-05T09:28:53Z"
 }
