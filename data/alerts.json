@@ -36808,6 +36808,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-05T09:28:53Z"
+  "feed_errors": [
+    "Cyclone geometry XAVIER-26: The read operation timed out"
+  ],
+  "updated": "2026-12-05T13:05:48Z"
 }
