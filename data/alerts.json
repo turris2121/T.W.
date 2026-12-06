@@ -119,13 +119,13 @@
       "title": "Green flood alert in United States",
       "name": "",
       "country": "United States",
-      "lat": 33.8333333,
-      "lon": -111.950833,
+      "lat": 33.7544657,
+      "lon": -84.3898151,
       "time": "2026-11-20T09:07:26Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
       "current": true,
       "eventid": "1104290",
-      "episodeid": "7"
+      "episodeid": "8"
     },
     {
       "id": "gdacs:FL1104292",
@@ -151,13 +151,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": 0.4830189,
-      "lon": 121.2213007,
+      "lat": -2.2332881,
+      "lon": 113.9089617,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "92"
+      "episodeid": "93"
     }
   ],
   "volcanoes": [
@@ -36956,8 +36956,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry BERTRAND-27: The read operation timed out"
-  ],
-  "updated": "2026-12-06T07:45:20Z"
+  "feed_errors": [],
+  "updated": "2026-12-06T08:35:26Z"
 }
