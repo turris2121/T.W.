@@ -2,7 +2,8 @@
   "sent": {
     "cdc:https://wwwnc.cdc.gov/travel/notices/level2/zika-indonesia": "2026-11-25T03:04:27Z",
     "noaa:urn:uuid:9c9ef975-412b-4e05-b7d1-984f61b6eea1:Tsunami Message Number 1:Warning": "2026-11-30T03:42:13Z",
-    "noaa:urn:uuid:89170737-cfa0-46c4-a0fe-887f2487a843:Tsunami Message Number 3:Advisory": "2026-11-30T04:51:41Z"
+    "noaa:urn:uuid:89170737-cfa0-46c4-a0fe-887f2487a843:Tsunami Message Number 3:Advisory": "2026-11-30T04:51:41Z",
+    "wx:bf7cc16480:2026-12-10:apparent_temperature_max:L4": "2026-12-07T01:25:39Z"
   },
-  "last_slow": "2026-12-07T00:12:59Z"
+  "last_slow": "2026-12-07T01:25:39Z"
 }
