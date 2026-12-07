@@ -1,19 +1,6 @@
 {
   "official_tsunami": [],
-  "tsunami_info": [
-    {
-      "id": "noaa:urn:uuid:f94e7a6a-33d1-48a0-bb31-dfc6187fb70b:Tsunami Information Statement Number 1",
-      "center": "NTWC (US National Tsunami Warning Center)",
-      "bulletin": "Tsunami Information Statement Number 1",
-      "category": "Information",
-      "region": "25 miles SW of Haines, Alaska",
-      "mag": 4.0,
-      "lat": 59.1,
-      "lon": -136.1,
-      "time": "2026-12-04T23:55:43Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/04/tpjows/1/WEAK53/WEAK53.txt"
-    }
-  ],
+  "tsunami_info": [],
   "gdacs": [
     {
       "id": "gdacs:FL1104310",
@@ -37039,5 +37026,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-06T19:42:39Z"
+  "updated": "2026-12-07T00:12:59Z"
 }
