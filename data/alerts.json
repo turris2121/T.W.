@@ -67,6 +67,22 @@
       "episodeid": "24"
     },
     {
+      "id": "gdacs:FL1104294",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Colombia",
+      "name": "",
+      "country": "Colombia",
+      "lat": 3.4108435,
+      "lon": -76.5812127,
+      "time": "2026-11-23T07:13:16Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
+      "current": true,
+      "eventid": "1104294",
+      "episodeid": "4"
+    },
+    {
       "id": "gdacs:FL1104290",
       "type": "FL",
       "kind": "Flood",
@@ -74,13 +90,13 @@
       "title": "Green flood alert in United States",
       "name": "",
       "country": "United States",
-      "lat": 33.7544657,
-      "lon": -84.3898151,
+      "lat": 34.8045487,
+      "lon": -86.9711698,
       "time": "2026-11-20T09:07:26Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
       "current": true,
       "eventid": "1104290",
-      "episodeid": "8"
+      "episodeid": "10"
     },
     {
       "id": "gdacs:FL1104292",
@@ -60370,5 +60386,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-08T08:56:27Z"
+  "updated": "2026-12-08T09:57:29Z"
 }
