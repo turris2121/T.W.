@@ -48984,6 +48984,17 @@
   ],
   "health": [
     {
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+      "source": "CDC",
+      "level": 2,
+      "title": "Level 2 - Global Polio",
+      "subject": "Global Polio",
+      "global": true,
+      "summary": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines.",
+      "time": "2026-12-09T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
+    {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
       "source": "CDC",
       "level": 1,
@@ -49092,17 +49103,6 @@
       "summary": "An increased number of cases of yellow fever have been reported in Colombia.",
       "time": "2026-10-16T04:00:00Z",
       "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia"
-    },
-    {
-      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
-      "source": "CDC",
-      "level": 2,
-      "title": "Level 2 - Global Polio",
-      "subject": "Global Polio",
-      "global": true,
-      "summary": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines.",
-      "time": "2026-09-23T04:00:00Z",
-      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-costa-rica",
@@ -49392,5 +49392,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-09T09:11:35Z"
+  "updated": "2026-12-09T20:47:12Z"
 }
