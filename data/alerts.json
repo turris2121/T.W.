@@ -1,19 +1,6 @@
 {
   "official_tsunami": [],
-  "tsunami_info": [
-    {
-      "id": "noaa:urn:uuid:eba5f328-c9bf-4ef2-8eda-4e1dbb5e3051:Tsunami Information Statement Number 1",
-      "center": "NTWC (US National Tsunami Warning Center)",
-      "bulletin": "Tsunami Information Statement Number 1",
-      "category": "Information",
-      "region": "60 miles SE of Buldir I., Alaska",
-      "mag": 5.5,
-      "lat": 51.5,
-      "lon": 176.4,
-      "time": "2026-12-08T22:21:59Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/08/tpqz38/1/WEAK53/WEAK53.txt"
-    }
-  ],
+  "tsunami_info": [],
   "gdacs": [
     {
       "id": "gdacs:TC1001355",
@@ -49392,5 +49379,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-10T21:44:21Z"
+  "updated": "2026-12-10T22:56:23Z"
 }
