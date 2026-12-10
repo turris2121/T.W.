@@ -119,13 +119,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -8.7892855,
-      "lon": 117.146169,
+      "lat": 0.9043104,
+      "lon": 100.4573683,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "101"
+      "episodeid": "102"
     },
     {
       "id": "gdacs:FL1104239",
@@ -49391,6 +49391,9 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-10T06:04:58Z"
+  "feed_errors": [
+    "Cyclone geometry KAANI-26: The read operation timed out",
+    "Cyclone geometry BERTRAND-27: The read operation timed out"
+  ],
+  "updated": "2026-12-10T09:53:53Z"
 }
