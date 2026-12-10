@@ -49391,9 +49391,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry KAANI-26: The read operation timed out",
-    "Cyclone geometry BERTRAND-27: The read operation timed out"
-  ],
-  "updated": "2026-12-10T09:53:53Z"
+  "feed_errors": [],
+  "updated": "2026-12-10T11:22:54Z"
 }
