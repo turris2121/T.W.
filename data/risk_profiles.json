@@ -7,7 +7,7 @@
       "from": null,
       "to": null,
       "coastal": false,
-      "updated": "2026-12-04T20:29:34Z",
+      "updated": "2026-12-11T20:55:54Z",
       "errors": [],
       "country": "Spain",
       "region": "Community of Madrid",
@@ -44,7 +44,8 @@
             "name": "River flood",
             "level": "Low",
             "rank": 2,
-            "tip": "Avoid riverbanks and low ground after heavy rain."
+            "tip": "Avoid riverbanks and low ground after heavy rain.",
+            "probability": "There is a chance of more than 1% that potentially damaging and life-threatening river floods occur in the coming 10 years (return period of c. 1 in 1000 years)."
           },
           {
             "code": "LS",
@@ -99,16 +100,16 @@
         ]
       },
       "climate": {
-        "window": "04 Dec to 17 Dec",
+        "window": "11 Dec to 24 Dec",
         "years": "2006-2025",
         "days_sampled": 280,
-        "avg_max_c": 10.8,
-        "avg_rain_mm": 1.5,
+        "avg_max_c": 10.6,
+        "avg_rain_mm": 1.6,
         "pct_feels_35": 0,
         "pct_feels_41": 0,
-        "pct_rain_20": 1,
+        "pct_rain_20": 2,
         "pct_rain_50": 0,
-        "pct_gust_60": 2
+        "pct_gust_60": 4
       },
       "quakes": {
         "since": 1976,
@@ -133,7 +134,7 @@
         "radius_km": 200,
         "years": "1980-2025",
         "n_years": 46,
-        "window": "04 Dec to 17 Dec",
+        "window": "11 Dec to 24 Dec",
         "storms_within_radius": 0,
         "storms_near_dates": 0,
         "hurricanes_near_dates": 0,
@@ -152,7 +153,7 @@
       "from": "2026-12-20",
       "to": "2027-01-03",
       "coastal": true,
-      "updated": "2026-12-04T20:35:49Z",
+      "updated": "2026-12-11T20:57:46Z",
       "errors": [],
       "country": "Thailand",
       "region": "Phang-nga Province",
@@ -197,8 +198,7 @@
             "name": "River flood",
             "level": "Medium",
             "rank": 3,
-            "tip": "Avoid riverbanks and low ground after heavy rain.",
-            "probability": "There is a chance of more than 20% that potentially damaging and life-threatening river floods occur in the coming 10 years."
+            "tip": "Avoid riverbanks and low ground after heavy rain."
           },
           {
             "code": "TS",
@@ -307,7 +307,7 @@
       "from": null,
       "to": null,
       "coastal": true,
-      "updated": "2026-12-04T20:37:56Z",
+      "updated": "2026-12-11T21:01:49Z",
       "errors": [],
       "country": "Indonesia",
       "region": "Bali",
@@ -400,21 +400,20 @@
             "name": "Landslide",
             "level": "Low",
             "rank": 2,
-            "tip": "Avoid steep slopes, mountain roads and hillside stays during heavy rain.",
-            "probability": "This area has rainfall patterns, terrain slope, geology, soil, land cover and (potentially) earthquakes that make localized landslides an uncommon hazard phenomenon."
+            "tip": "Avoid steep slopes, mountain roads and hillside stays during heavy rain."
           }
         ]
       },
       "climate": {
-        "window": "04 Dec to 17 Dec",
+        "window": "11 Dec to 24 Dec",
         "years": "2006-2025",
         "days_sampled": 280,
-        "avg_max_c": 28.6,
-        "avg_rain_mm": 7.0,
-        "pct_feels_35": 52,
+        "avg_max_c": 28.4,
+        "avg_rain_mm": 9.3,
+        "pct_feels_35": 42,
         "pct_feels_41": 0,
-        "pct_rain_20": 6,
-        "pct_rain_50": 0,
+        "pct_rain_20": 11,
+        "pct_rain_50": 2,
         "pct_gust_60": 0
       },
       "quakes": {
@@ -440,7 +439,7 @@
         "radius_km": 200,
         "years": "1980-2025",
         "n_years": 46,
-        "window": "04 Dec to 17 Dec",
+        "window": "11 Dec to 24 Dec",
         "storms_within_radius": 2,
         "storms_near_dates": 1,
         "hurricanes_near_dates": 1,
