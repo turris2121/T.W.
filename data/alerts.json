@@ -20,8 +20,8 @@
       "type": "TC",
       "kind": "Tropical cyclone",
       "level": "Green",
-      "title": "Green notification for tropical cyclone SEVEN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
-      "name": "SEVEN-26",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+      "name": "YANI-26",
       "country": "Cook Islands",
       "lat": -7.8,
       "lon": -170.3,
@@ -338,9 +338,9 @@
   "cyclones": [
     {
       "id": "gdacs:TC1001356",
-      "name": "SEVEN-26",
+      "name": "YANI-26",
       "level": "Green",
-      "title": "Green notification for tropical cyclone SEVEN-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
       "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
       "lat": -7.8,
       "lon": -170.3,
@@ -62926,5 +62926,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-12T08:32:40Z"
+  "updated": "2026-12-12T10:49:45Z"
 }
