@@ -20,7 +20,7 @@
       "type": "TC",
       "kind": "Tropical cyclone",
       "level": "Green",
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
       "name": "YANI-26",
       "country": "Cook Islands",
       "lat": -7.9,
@@ -340,7 +340,7 @@
       "id": "gdacs:TC1001356",
       "name": "YANI-26",
       "level": "Green",
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
       "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
       "lat": -7.9,
       "lon": -168.9,
@@ -63196,6 +63196,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-12T20:27:03Z"
+  "feed_errors": [
+    "Cyclone geometry YANI-26: The read operation timed out"
+  ],
+  "updated": "2026-12-12T21:37:01Z"
 }
