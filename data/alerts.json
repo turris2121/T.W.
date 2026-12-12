@@ -62939,7 +62939,8 @@
     }
   ],
   "feed_errors": [
-    "Cyclone geometry YANI-26: The read operation timed out"
+    "Cyclone geometry YANI-26: HTTP Error 400: Bad Request",
+    "Cyclone geometry KAANI-26: The read operation timed out"
   ],
-  "updated": "2026-12-12T14:04:07Z"
+  "updated": "2026-12-12T15:04:17Z"
 }
