@@ -57955,8 +57955,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry BERTRAND-27: The read operation timed out"
-  ],
-  "updated": "2026-12-14T04:03:03Z"
+  "feed_errors": [],
+  "updated": "2026-12-14T05:48:13Z"
 }
