@@ -73,13 +73,13 @@ Data sources: [USGS](https://earthquake.usgs.gov/), [NOAA tsunami.gov](https://w
 2. **Pages:** repo *Settings → Pages → Source: GitHub Actions*.
 3. **Secrets:** *Settings → Secrets and variables → Actions → New repository secret*:
    - `NTFY_TOPIC`: your private, hard-to-guess topic (e.g. `family-tsunami-<random>`). Anyone who knows it can read the alerts, so share it only with family.
-   - *(optional, recommended)* `LOCATIONS_JSON`: your real trip list, same format as `config/locations.json`. This keeps your itinerary **out of the public repo**. If set, it overrides the file for alerts, and you can leave only generic places in the file (the map shows the file's places). Secret-only places get their risk profile in the pre-trip briefing push; they are never written to the repo.
+   - *(optional, recommended)* `LOCATIONS_JSON`: your real trip list, same format as `config/locations.json`. This keeps your itinerary **out of the public repo**. If set, it overrides the file for alerts, and you can leave only generic places in the file (the map shows the file's places). Secret-only places get their risk profile in the pre-trip briefing push; they are never written to the repo, and the GitHub run log shows only counts and levels, never their names or alert text.
 4. **Test:** *Actions → Tsunami watch → Run workflow → tick "Send a test notification"*. Your phones should buzz.
 
 ### Editing places
 Edit `config/locations.json` (or the `LOCATIONS_JSON` secret) directly on GitHub:
 ```json
-{ "name": "Khao Lak hotel", "lat": 8.64, "lon": 98.25, "coastal": true, "from": "2026-12-20", "to": "2027-01-03" }
+{ "name": "Khao Lak hotel", "lat": 8.64, "lon": 98.25, "coastal": true, "from": "2030-01-10", "to": "2030-01-20" }
 ```
 - `coastal: false` for inland places (only shaking alerts).
 - Dates are optional. A place is watched from 2 days before `from` until 1 day after `to`. Without dates it's watched always.

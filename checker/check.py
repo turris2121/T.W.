@@ -452,7 +452,12 @@ def main():
     today = now.date()
     all_locs = load_locations(args.test_location)
     locations = [l for l in all_locs if is_active(l, today)]
-    print("Active locations: %s" % (", ".join(l["name"] for l in locations) or "none"))
+    # GitHub run logs of a public repo are public: no place names or alert text there.
+    public_log = os.environ.get("GITHUB_ACTIONS") == "true"
+    if public_log:
+        print("Active locations: %d" % len(locations))
+    else:
+        print("Active locations: %s" % (", ".join(l["name"] for l in locations) or "none"))
     profiles = load_json(PROFILES_FILE, {"profiles": []}).get("profiles", [])
 
     if args.briefing:
@@ -518,7 +523,10 @@ def main():
     if not topic and not args.dry_run:
         print("NTFY_TOPIC not set: printing only.")
     for n in sorted(new, key=lambda n: -n["level"]):
-        print("\n=== [level %d] %s\n%s\n%s" % (n["level"], n["title"], n["body"], n["url"]))
+        if public_log:
+            print("Alert: level %d" % n["level"])
+        else:
+            print("\n=== [level %d] %s\n%s\n%s" % (n["level"], n["title"], n["body"], n["url"]))
         if args.dry_run or not topic:
             continue
         try:

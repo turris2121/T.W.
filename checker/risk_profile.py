@@ -11,7 +11,7 @@ Sources:
 
 Usage:
   python3 checker/risk_profile.py                     # refresh data/risk_profiles.json (public places)
-  python3 checker/risk_profile.py --test-location "Khao Lak,8.64,98.25" [--from 2026-12-20 --to 2027-01-03]
+  python3 checker/risk_profile.py --test-location "Khao Lak,8.64,98.25" [--from 2030-01-10 --to 2030-01-20]
 """
 
 import argparse

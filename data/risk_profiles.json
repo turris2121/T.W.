@@ -150,10 +150,10 @@
       "name": "Khao Lak, Thailand (example)",
       "lat": 8.64,
       "lon": 98.25,
-      "from": "2026-12-20",
-      "to": "2027-01-03",
+      "from": null,
+      "to": null,
       "coastal": true,
-      "updated": "2026-12-11T20:57:46Z",
+      "updated": "2026-12-14T06:09:23Z",
       "errors": [],
       "country": "Thailand",
       "region": "Phang-nga Province",
@@ -198,7 +198,8 @@
             "name": "River flood",
             "level": "Medium",
             "rank": 3,
-            "tip": "Avoid riverbanks and low ground after heavy rain."
+            "tip": "Avoid riverbanks and low ground after heavy rain.",
+            "probability": "There is a chance of more than 20% that potentially damaging and life-threatening river floods occur in the coming 10 years."
           },
           {
             "code": "TS",
@@ -249,12 +250,12 @@
         ]
       },
       "climate": {
-        "window": "20 Dec to 03 Jan",
+        "window": "14 Dec to 27 Dec",
         "years": "2006-2025",
-        "days_sampled": 300,
-        "avg_max_c": 29.6,
-        "avg_rain_mm": 2.5,
-        "pct_feels_35": 34,
+        "days_sampled": 280,
+        "avg_max_c": 29.5,
+        "avg_rain_mm": 2.6,
+        "pct_feels_35": 38,
         "pct_feels_41": 0,
         "pct_rain_20": 1,
         "pct_rain_50": 0,
@@ -266,8 +267,8 @@
         "m7_1000km": 14,
         "p_year_m6_300km": 0.0,
         "p_trip_m6_300km": 0.0,
-        "p_trip_m7_1000km": 1.14,
-        "trip_days": 15
+        "p_trip_m7_1000km": 1.07,
+        "trip_days": 14
       },
       "tsunamis": {
         "radius_km": 1000,
@@ -283,7 +284,7 @@
         "radius_km": 200,
         "years": "1980-2025",
         "n_years": 46,
-        "window": "20 Dec to 03 Jan",
+        "window": "14 Dec to 27 Dec",
         "storms_within_radius": 3,
         "storms_near_dates": 1,
         "hurricanes_near_dates": 0,
