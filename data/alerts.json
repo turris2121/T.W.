@@ -32712,6 +32712,17 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
     },
     {
+      "id": "who:2026-DON635",
+      "source": "WHO",
+      "level": null,
+      "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "subject": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "global": false,
+      "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenz",
+      "time": "2026-12-15T19:00:00Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+    },
+    {
       "id": "who:2026-DON632",
       "source": "WHO",
       "level": null,
@@ -32822,8 +32833,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry YANI-26: The read operation timed out"
-  ],
-  "updated": "2026-12-15T08:30:25Z"
+  "feed_errors": [],
+  "updated": "2026-12-15T10:19:03Z"
 }
