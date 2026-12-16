@@ -27732,15 +27732,15 @@
   ],
   "health": [
     {
-      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/nipah-india",
       "source": "CDC",
-      "level": 2,
-      "title": "Level 2 - Chikungunya in Cuba",
-      "subject": "Chikungunya in Cuba",
+      "level": 1,
+      "title": "Level 1 - Nipah Virus in India",
+      "subject": "Nipah Virus in India",
       "global": false,
-      "summary": "There has been a sharp increase in cases of chikungunya reported in travelers returning from Cuba. Mosquitoes spread the virus that causes chikungunya.",
-      "time": "2026-12-10T05:00:00Z",
-      "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba"
+      "summary": "There is an outbreak of Nipah virus infection in Telangana State, India.",
+      "time": "2026-12-16T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india"
     },
     {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
@@ -27752,6 +27752,17 @@
       "summary": "High rates of illness and death due to Rocky Mountain spotted fever (RMSF) have been reported in the northern region of Mexico along the U.S. border, particularly in Chihuahua, Baja California, Sonora, Coahuila, and Nuevo León states.",
       "time": "2026-12-10T05:00:00Z",
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico"
+    },
+    {
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+      "source": "CDC",
+      "level": 2,
+      "title": "Level 2 - Chikungunya in Cuba",
+      "subject": "Chikungunya in Cuba",
+      "global": false,
+      "summary": "There has been a sharp increase in cases of chikungunya reported in travelers returning from Cuba. Mosquitoes spread the virus that causes chikungunya.",
+      "time": "2026-12-10T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba"
     },
     {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
@@ -28150,8 +28161,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry BERTRAND-27: The read operation timed out"
-  ],
-  "updated": "2026-12-16T16:59:34Z"
+  "feed_errors": [],
+  "updated": "2026-12-16T17:27:30Z"
 }
