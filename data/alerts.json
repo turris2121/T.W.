@@ -23385,6 +23385,17 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india"
     },
     {
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/dengue-global",
+      "source": "CDC",
+      "level": 1,
+      "title": "Level 1 - Global Dengue",
+      "subject": "Global Dengue",
+      "global": true,
+      "summary": "Dengue is a year-round risk in many parts of the world, with outbreaks commonly occurring every 2–5 years. Travelers to risk areas should prevent mosquito bites.",
+      "time": "2026-12-16T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+    },
+    {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
       "source": "CDC",
       "level": 1,
@@ -23440,17 +23451,6 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
     },
     {
-      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan",
-      "source": "CDC",
-      "level": 2,
-      "title": "Level 2 - Yellow Fever in the Republic of South Sudan",
-      "subject": "Yellow Fever in the Republic of South Sudan",
-      "global": false,
-      "summary": "There is an outbreak of yellow fever in Yei and Morobo Counties of South Sudan.",
-      "time": "2026-11-25T05:00:00Z",
-      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan"
-    },
-    {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
       "source": "CDC",
       "level": 2,
@@ -23460,6 +23460,17 @@
       "summary": "There is an outbreak of chikungunya in El Paraíso, Honduras. You can protect yourself by preventing mosquito bites.",
       "time": "2026-11-25T05:00:00Z",
       "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras"
+    },
+    {
+      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan",
+      "source": "CDC",
+      "level": 2,
+      "title": "Level 2 - Yellow Fever in the Republic of South Sudan",
+      "subject": "Yellow Fever in the Republic of South Sudan",
+      "global": false,
+      "summary": "There is an outbreak of yellow fever in Yei and Morobo Counties of South Sudan.",
+      "time": "2026-11-25T05:00:00Z",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan"
     },
     {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/mdr-typhoid-senegal",
@@ -23482,17 +23493,6 @@
       "summary": "Increased cases of malaria have been reported in areas of Panama that were previously considered no-risk.",
       "time": "2026-11-17T05:00:00Z",
       "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
-    },
-    {
-      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/dengue-global",
-      "source": "CDC",
-      "level": 1,
-      "title": "Level 1 - Global Dengue",
-      "subject": "Global Dengue",
-      "global": true,
-      "summary": "Dengue is a year-round risk in many parts of the world, with outbreaks commonly occurring every 2–5 years. Travelers to risk areas should prevent mosquito bites.",
-      "time": "2026-11-10T05:00:00Z",
-      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
@@ -23804,5 +23804,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-17T13:49:01Z"
+  "updated": "2026-12-17T18:09:25Z"
 }
