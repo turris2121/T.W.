@@ -16,22 +16,6 @@
   ],
   "gdacs": [
     {
-      "id": "gdacs:VO1000154",
-      "type": "VO",
-      "kind": "Volcano",
-      "level": "Green",
-      "title": "Volcanic eruption is on going for Kanlaon in Philippines",
-      "name": "Kanlaon",
-      "country": "Philippines",
-      "lat": 10.412,
-      "lon": 123.132,
-      "time": "2026-12-16T07:27:18Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
-      "current": true,
-      "eventid": "1000154",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:TC1001356",
       "type": "TC",
       "kind": "Tropical cyclone",
@@ -23804,5 +23788,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-17T18:09:25Z"
+  "updated": "2026-12-17T18:49:01Z"
 }
