@@ -23774,19 +23774,10 @@
       "summary": "Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region: Burkina Faso, Cameroon, the Central Africa",
       "time": "2026-11-06T19:00:00Z",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
-    },
-    {
-      "id": "who:2026-DON623",
-      "source": "WHO",
-      "level": null,
-      "title": "Shamonda virus in human - France",
-      "subject": "Shamonda virus in human - France",
-      "global": false,
-      "summary": "On 20 October 2026, the National IHR Focal Point (NFP) of France notified WHO regarding the first documented human infection with Shamonda virus (SHAV). The case was an immunocompromised older man from eastern France with no travel history during the preceding year. He developed severe neurological ",
-      "time": "2026-11-02T19:00:00Z",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-17T18:49:01Z"
+  "feed_errors": [
+    "Cyclone geometry BERTRAND-27: The read operation timed out"
+  ],
+  "updated": "2026-12-17T19:28:27Z"
 }
