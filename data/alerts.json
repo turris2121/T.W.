@@ -48,6 +48,22 @@
       "episodeid": "11"
     },
     {
+      "id": "gdacs:FL1104323",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Paraguay",
+      "name": "",
+      "country": "Paraguay",
+      "lat": -26.833333,
+      "lon": -55.833333,
+      "time": "2026-12-17T05:06:08Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323",
+      "current": true,
+      "eventid": "1104323",
+      "episodeid": "4"
+    },
+    {
       "id": "gdacs:TC1001353",
       "type": "TC",
       "kind": "Tropical cyclone",
@@ -119,13 +135,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -6.9559146,
-      "lon": 107.6939552,
+      "lat": -7.3032412,
+      "lon": 110.0044145,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "130"
+      "episodeid": "132"
     },
     {
       "id": "gdacs:FL1104216",
@@ -23788,5 +23804,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-17T09:03:15Z"
+  "updated": "2026-12-17T09:46:47Z"
 }
