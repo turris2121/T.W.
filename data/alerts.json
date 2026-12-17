@@ -119,13 +119,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": 2.1923519,
-      "lon": 99.3812201,
+      "lat": -6.9559146,
+      "lon": 107.6939552,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "129"
+      "episodeid": "130"
     },
     {
       "id": "gdacs:FL1104216",
@@ -23788,5 +23788,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-17T05:38:31Z"
+  "updated": "2026-12-17T09:03:15Z"
 }
