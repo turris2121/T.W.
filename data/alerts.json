@@ -692,7 +692,10 @@
     }
   ],
   "feed_errors": [
-    "GDACS: <urlopen error timed out>"
+    "GDACS: <urlopen error timed out>",
+    "Forecast: HTTP Error 429: Too Many Requests",
+    "Forecast: HTTP Error 429: Too Many Requests",
+    "Forecast: HTTP Error 429: Too Many Requests"
   ],
-  "updated": "2026-12-17T19:58:03Z"
+  "updated": "2026-12-17T20:28:00Z"
 }
