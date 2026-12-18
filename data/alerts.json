@@ -2,6 +2,18 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
+      "id": "noaa:urn:uuid:cbb952ca-7db4-409b-9d1b-74fb5368f0f5:TSUNAMI INFORMATION STATEMENT NUMBER   1",
+      "center": "PTWC (Pacific Tsunami Warning Center)",
+      "bulletin": "TSUNAMI INFORMATION STATEMENT NUMBER 1",
+      "category": "Information",
+      "region": "ABOUT 16 MILES EAST OF GUGUAN",
+      "mag": 5.6,
+      "lat": 17.34,
+      "lon": 146.1,
+      "time": "2026-12-18T22:42:32Z",
+      "url": "https://www.tsunami.gov/events/PHEB/2026/12/18/26352050/1/WEGM42/WEGM42.txt"
+    },
+    {
       "id": "noaa:urn:uuid:dd9dac9e-d560-4ece-9ed2-8adcf8aa4bf9:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
@@ -23857,5 +23869,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T19:50:50Z"
+  "updated": "2026-12-18T22:48:52Z"
 }
