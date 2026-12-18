@@ -16,6 +16,38 @@
   ],
   "gdacs": [
     {
+      "id": "gdacs:FL1104325",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Ecuador, Indonesia",
+      "name": "",
+      "country": "Ecuador, Indonesia",
+      "lat": -2.1900572,
+      "lon": -79.8868669,
+      "time": "2026-12-18T11:35:45Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
+      "current": true,
+      "eventid": "1104325",
+      "episodeid": "1"
+    },
+    {
+      "id": "gdacs:FL1104326",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Peru",
+      "name": "",
+      "country": "Peru",
+      "lat": -13.0,
+      "lon": -75.0,
+      "time": "2026-12-18T11:36:17Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+      "current": true,
+      "eventid": "1104326",
+      "episodeid": "1"
+    },
+    {
       "id": "gdacs:FL1104324",
       "type": "FL",
       "kind": "Flood",
@@ -183,13 +215,13 @@
       "title": "Green flood alert in Ecuador",
       "name": "",
       "country": "Ecuador",
-      "lat": -4.0042008,
-      "lon": -78.9577754,
+      "lat": -1.4941273,
+      "lon": -79.5542485,
       "time": "2026-09-17T10:54:34Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
       "current": true,
       "eventid": "1104167",
-      "episodeid": "38"
+      "episodeid": "39"
     }
   ],
   "volcanoes": [
@@ -23809,5 +23841,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T11:40:51Z"
+  "updated": "2026-12-18T12:15:57Z"
 }
