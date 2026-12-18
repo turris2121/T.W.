@@ -16,6 +16,22 @@
   ],
   "gdacs": [
     {
+      "id": "gdacs:FL1104324",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Bolivia",
+      "name": "",
+      "country": "Bolivia",
+      "lat": -14.0,
+      "lon": -65.0,
+      "time": "2026-12-18T11:34:39Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+      "current": true,
+      "eventid": "1104324",
+      "episodeid": "2"
+    },
+    {
       "id": "gdacs:TC1001356",
       "type": "TC",
       "kind": "Tropical cyclone",
@@ -62,6 +78,22 @@
       "current": true,
       "eventid": "1001353",
       "episodeid": "56"
+    },
+    {
+      "id": "gdacs:FL1104311",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Paraguay",
+      "name": "",
+      "country": "Paraguay",
+      "lat": -26.4740118,
+      "lon": -57.1097489,
+      "time": "2026-12-02T08:19:22Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
+      "current": true,
+      "eventid": "1104311",
+      "episodeid": "6"
     },
     {
       "id": "gdacs:FL1104305",
@@ -135,13 +167,13 @@
       "title": "Green flood alert in Brazil",
       "name": "",
       "country": "Brazil",
-      "lat": -22.0702705,
-      "lon": -48.4333875,
+      "lat": -15.5587854,
+      "lon": -56.2921698,
       "time": "2026-10-09T06:06:33Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
       "current": true,
       "eventid": "1104216",
-      "episodeid": "37"
+      "episodeid": "39"
     },
     {
       "id": "gdacs:FL1104167",
@@ -23777,5 +23809,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T09:09:00Z"
+  "updated": "2026-12-18T11:40:51Z"
 }
