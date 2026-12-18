@@ -2,18 +2,6 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:2e24977a-ed77-475e-aa3f-40e4dd51dbfc:TSUNAMI INFORMATION STATEMENT NUMBER   1",
-      "center": "PTWC (Pacific Tsunami Warning Center)",
-      "bulletin": "TSUNAMI INFORMATION STATEMENT NUMBER 1",
-      "category": "Information",
-      "region": "KURIL ISLANDS",
-      "mag": 7.2,
-      "lat": 43.779,
-      "lon": 147.689,
-      "time": "2026-12-18T13:06:33Z",
-      "url": "https://www.tsunami.gov/events/PHEB/2026/12/18/26352001/1/WEGM42/WEGM42.txt"
-    },
-    {
       "id": "noaa:urn:uuid:dd9dac9e-d560-4ece-9ed2-8adcf8aa4bf9:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
@@ -35,13 +23,13 @@
       "title": "Green flood alert in Ecuador, Indonesia",
       "name": "",
       "country": "Ecuador, Indonesia",
-      "lat": -2.1900572,
-      "lon": -79.8868669,
+      "lat": -6.2459838,
+      "lon": 106.9941648,
       "time": "2026-12-18T11:35:45Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
       "current": true,
       "eventid": "1104325",
-      "episodeid": "1"
+      "episodeid": "4"
     },
     {
       "id": "gdacs:FL1104326",
@@ -195,13 +183,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -7.3032412,
-      "lon": 110.0044145,
+      "lat": -1.7069965,
+      "lon": 102.7140041,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "132"
+      "episodeid": "133"
     },
     {
       "id": "gdacs:FL1104216",
@@ -23853,5 +23841,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T13:07:46Z"
+  "updated": "2026-12-18T13:56:08Z"
 }
