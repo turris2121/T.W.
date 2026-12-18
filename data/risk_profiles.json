@@ -7,7 +7,7 @@
       "from": null,
       "to": null,
       "coastal": false,
-      "updated": "2026-12-11T20:55:54Z",
+      "updated": "2026-12-18T21:22:00Z",
       "errors": [],
       "country": "Spain",
       "region": "Community of Madrid",
@@ -100,14 +100,14 @@
         ]
       },
       "climate": {
-        "window": "11 Dec to 24 Dec",
+        "window": "18 Dec to 31 Dec",
         "years": "2006-2025",
         "days_sampled": 280,
-        "avg_max_c": 10.6,
-        "avg_rain_mm": 1.6,
+        "avg_max_c": 10.3,
+        "avg_rain_mm": 1.2,
         "pct_feels_35": 0,
         "pct_feels_41": 0,
-        "pct_rain_20": 2,
+        "pct_rain_20": 1,
         "pct_rain_50": 0,
         "pct_gust_60": 4
       },
@@ -134,7 +134,7 @@
         "radius_km": 200,
         "years": "1980-2025",
         "n_years": 46,
-        "window": "11 Dec to 24 Dec",
+        "window": "18 Dec to 31 Dec",
         "storms_within_radius": 0,
         "storms_near_dates": 0,
         "hurricanes_near_dates": 0,
@@ -308,7 +308,7 @@
       "from": null,
       "to": null,
       "coastal": true,
-      "updated": "2026-12-11T21:01:49Z",
+      "updated": "2026-12-18T21:22:41Z",
       "errors": [],
       "country": "Indonesia",
       "region": "Bali",
@@ -401,21 +401,22 @@
             "name": "Landslide",
             "level": "Low",
             "rank": 2,
-            "tip": "Avoid steep slopes, mountain roads and hillside stays during heavy rain."
+            "tip": "Avoid steep slopes, mountain roads and hillside stays during heavy rain.",
+            "probability": "This area has rainfall patterns, terrain slope, geology, soil, land cover and (potentially) earthquakes that make localized landslides an uncommon hazard phenomenon."
           }
         ]
       },
       "climate": {
-        "window": "11 Dec to 24 Dec",
+        "window": "18 Dec to 31 Dec",
         "years": "2006-2025",
         "days_sampled": 280,
-        "avg_max_c": 28.4,
-        "avg_rain_mm": 9.3,
-        "pct_feels_35": 42,
+        "avg_max_c": 28.5,
+        "avg_rain_mm": 10.1,
+        "pct_feels_35": 36,
         "pct_feels_41": 0,
-        "pct_rain_20": 11,
+        "pct_rain_20": 12,
         "pct_rain_50": 2,
-        "pct_gust_60": 0
+        "pct_gust_60": 1
       },
       "quakes": {
         "since": 1976,
@@ -440,7 +441,7 @@
         "radius_km": 200,
         "years": "1980-2025",
         "n_years": 46,
-        "window": "11 Dec to 24 Dec",
+        "window": "18 Dec to 31 Dec",
         "storms_within_radius": 2,
         "storms_near_dates": 1,
         "hurricanes_near_dates": 1,
