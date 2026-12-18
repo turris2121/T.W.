@@ -23856,6 +23856,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-18T15:53:04Z"
+  "feed_errors": [
+    "Cyclone geometry YANI-26: The read operation timed out"
+  ],
+  "updated": "2026-12-18T19:13:10Z"
 }
