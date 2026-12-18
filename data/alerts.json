@@ -23,13 +23,13 @@
       "title": "Green flood alert in Ecuador, Indonesia",
       "name": "",
       "country": "Ecuador, Indonesia",
-      "lat": -6.8891904,
-      "lon": 107.6404716,
+      "lat": 2.1923519,
+      "lon": 99.3812201,
       "time": "2026-12-18T11:35:45Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
       "current": true,
       "eventid": "1104325",
-      "episodeid": "5"
+      "episodeid": "9"
     },
     {
       "id": "gdacs:FL1104326",
@@ -45,6 +45,22 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
       "current": true,
       "eventid": "1104326",
+      "episodeid": "1"
+    },
+    {
+      "id": "gdacs:FL1104327",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Israel",
+      "name": "",
+      "country": "Israel",
+      "lat": 31.673851,
+      "lon": 34.5752428,
+      "time": "2026-12-18T15:23:01Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
+      "current": true,
+      "eventid": "1104327",
       "episodeid": "1"
     },
     {
@@ -23841,5 +23857,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T15:18:16Z"
+  "updated": "2026-12-18T15:53:04Z"
 }
