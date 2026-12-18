@@ -2,16 +2,28 @@
   "official_tsunami": [],
   "tsunami_info": [
     {
-      "id": "noaa:urn:uuid:a7326315-9fd9-4eb1-b907-1b3569cbb832:Tsunami Information Statement Number 1",
+      "id": "noaa:urn:uuid:2e24977a-ed77-475e-aa3f-40e4dd51dbfc:TSUNAMI INFORMATION STATEMENT NUMBER   1",
+      "center": "PTWC (Pacific Tsunami Warning Center)",
+      "bulletin": "TSUNAMI INFORMATION STATEMENT NUMBER 1",
+      "category": "Information",
+      "region": "KURIL ISLANDS",
+      "mag": 7.2,
+      "lat": 43.779,
+      "lon": 147.689,
+      "time": "2026-12-18T13:06:33Z",
+      "url": "https://www.tsunami.gov/events/PHEB/2026/12/18/26352001/1/WEGM42/WEGM42.txt"
+    },
+    {
+      "id": "noaa:urn:uuid:dd9dac9e-d560-4ece-9ed2-8adcf8aa4bf9:Tsunami Information Statement Number 1",
       "center": "NTWC (US National Tsunami Warning Center)",
       "bulletin": "Tsunami Information Statement Number 1",
       "category": "Information",
-      "region": "45 miles NW of Amchitka, Alaska",
-      "mag": 5.5,
-      "lat": 51.9,
-      "lon": 178.2,
-      "time": "2026-12-16T21:21:21Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/16/tq5plq/1/WEAK53/WEAK53.txt"
+      "region": "near the Kuril Islands, Russia",
+      "mag": 7.2,
+      "lat": 43.8,
+      "lon": 147.7,
+      "time": "2026-12-18T13:05:56Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/18/tq8rv9/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -23841,5 +23853,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-18T12:15:57Z"
+  "updated": "2026-12-18T13:07:46Z"
 }
