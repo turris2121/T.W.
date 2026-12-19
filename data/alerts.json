@@ -156,54 +156,6 @@
       "episodeid": "6"
     },
     {
-      "id": "gdacs:FL1104305",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Argentina",
-      "name": "",
-      "country": "Argentina",
-      "lat": -26.737224,
-      "lon": -54.4315257,
-      "time": "2026-11-29T09:07:43Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-      "current": true,
-      "eventid": "1104305",
-      "episodeid": "8"
-    },
-    {
-      "id": "gdacs:FL1104290",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in United States",
-      "name": "",
-      "country": "United States",
-      "lat": 28.785203,
-      "lon": -82.1325817,
-      "time": "2026-11-20T09:07:26Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-      "current": true,
-      "eventid": "1104290",
-      "episodeid": "12"
-    },
-    {
-      "id": "gdacs:FL1104292",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Türkiye",
-      "name": "",
-      "country": "Türkiye",
-      "lat": 36.8328277,
-      "lon": 33.9685895,
-      "time": "2026-11-21T12:32:41Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
-      "current": true,
-      "eventid": "1104292",
-      "episodeid": "7"
-    },
-    {
       "id": "gdacs:FL1104253",
       "type": "FL",
       "kind": "Flood",
@@ -23869,5 +23821,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-19T00:57:11Z"
+  "updated": "2026-12-19T01:43:52Z"
 }
