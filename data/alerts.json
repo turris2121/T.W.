@@ -23710,6 +23710,17 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
     },
     {
+      "id": "who:2026-DON634",
+      "source": "WHO",
+      "level": null,
+      "title": "Nipah virus infection-India",
+      "subject": "Nipah virus infection-India",
+      "global": false,
+      "summary": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including",
+      "time": "2026-12-19T19:00:00Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+    },
+    {
       "id": "who:2026-DON633",
       "source": "WHO",
       "level": null,
@@ -23854,5 +23865,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-19T09:28:58Z"
+  "updated": "2026-12-19T11:45:04Z"
 }
