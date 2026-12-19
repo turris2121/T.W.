@@ -23864,6 +23864,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-19T17:38:27Z"
+  "feed_errors": [
+    "Cyclone geometry YANI-26: HTTP Error 400: Bad Request"
+  ],
+  "updated": "2026-12-19T18:29:59Z"
 }
