@@ -35,13 +35,13 @@
       "title": "Green flood alert in Ecuador, Indonesia",
       "name": "",
       "country": "Ecuador, Indonesia",
-      "lat": 2.1923519,
-      "lon": 99.3812201,
+      "lat": -7.4628063,
+      "lon": 112.4330618,
       "time": "2026-12-18T11:35:45Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
       "current": true,
       "eventid": "1104325",
-      "episodeid": "9"
+      "episodeid": "10"
     },
     {
       "id": "gdacs:FL1104326",
@@ -85,7 +85,7 @@
       "country": "Bolivia",
       "lat": -14.0,
       "lon": -65.0,
-      "time": "2026-12-19T08:35:43Z",
+      "time": "2026-12-19T09:15:51Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -23854,5 +23854,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-19T08:59:03Z"
+  "updated": "2026-12-19T09:28:58Z"
 }
