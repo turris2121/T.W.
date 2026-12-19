@@ -23864,10 +23864,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
     }
   ],
-  "feed_errors": [
-    "Forecast: HTTP Error 429: Too Many Requests",
-    "Forecast: HTTP Error 429: Too Many Requests",
-    "Forecast: HTTP Error 429: Too Many Requests"
-  ],
-  "updated": "2026-12-19T20:37:30Z"
+  "feed_errors": [],
+  "updated": "2026-12-19T21:03:10Z"
 }
