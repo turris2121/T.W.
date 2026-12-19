@@ -23710,6 +23710,39 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
     },
     {
+      "id": "who:2026-DON633",
+      "source": "WHO",
+      "level": null,
+      "title": "Mpox clade Ia, Germany",
+      "subject": "Mpox clade Ia, Germany",
+      "global": false,
+      "summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ",
+      "time": "2026-12-18T19:00:00Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+    },
+    {
+      "id": "who:2026-DON637",
+      "source": "WHO",
+      "level": null,
+      "title": "Yellow fever - WHO African Region",
+      "subject": "Yellow fever - WHO African Region",
+      "global": false,
+      "summary": "Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across",
+      "time": "2026-12-18T19:00:00Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+    },
+    {
+      "id": "who:2026-DON636",
+      "source": "WHO",
+      "level": null,
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "subject": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "global": false,
+      "summary": "Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected pr",
+      "time": "2026-12-18T18:10:06Z",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    },
+    {
       "id": "who:2026-DON635",
       "source": "WHO",
       "level": null,
@@ -23821,5 +23854,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-19T01:43:52Z"
+  "updated": "2026-12-19T02:22:26Z"
 }
