@@ -12,18 +12,6 @@
       "lon": 146.1,
       "time": "2026-12-18T22:42:32Z",
       "url": "https://www.tsunami.gov/events/PHEB/2026/12/18/26352050/1/WEGM42/WEGM42.txt"
-    },
-    {
-      "id": "noaa:urn:uuid:dd9dac9e-d560-4ece-9ed2-8adcf8aa4bf9:Tsunami Information Statement Number 1",
-      "center": "NTWC (US National Tsunami Warning Center)",
-      "bulletin": "Tsunami Information Statement Number 1",
-      "category": "Information",
-      "region": "near the Kuril Islands, Russia",
-      "mag": 7.2,
-      "lat": 43.8,
-      "lon": 147.7,
-      "time": "2026-12-18T13:05:56Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/18/tq8rv9/1/WEAK53/WEAK53.txt"
     }
   ],
   "gdacs": [
@@ -117,7 +105,7 @@
       "country": "Bolivia",
       "lat": -14.0,
       "lon": -65.0,
-      "time": "2026-12-20T10:01:17Z",
+      "time": "2026-12-20T13:01:09Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -9157,5 +9145,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-20T12:53:49Z"
+  "updated": "2026-12-20T13:34:52Z"
 }
