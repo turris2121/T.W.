@@ -124,22 +124,6 @@
       "episodeid": "11"
     },
     {
-      "id": "gdacs:FL1104323",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Paraguay",
-      "name": "",
-      "country": "Paraguay",
-      "lat": -26.833333,
-      "lon": -55.833333,
-      "time": "2026-12-17T05:06:08Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323",
-      "current": true,
-      "eventid": "1104323",
-      "episodeid": "4"
-    },
-    {
       "id": "gdacs:TC1001353",
       "type": "TC",
       "kind": "Tropical cyclone",
@@ -154,22 +138,6 @@
       "current": true,
       "eventid": "1001353",
       "episodeid": "56"
-    },
-    {
-      "id": "gdacs:FL1104311",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Paraguay",
-      "name": "",
-      "country": "Paraguay",
-      "lat": -26.4740118,
-      "lon": -57.1097489,
-      "time": "2026-12-02T08:19:22Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-      "current": true,
-      "eventid": "1104311",
-      "episodeid": "6"
     },
     {
       "id": "gdacs:FL1104253",
@@ -201,22 +169,6 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
       "current": true,
       "eventid": "1104216",
-      "episodeid": "39"
-    },
-    {
-      "id": "gdacs:FL1104167",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Ecuador",
-      "name": "",
-      "country": "Ecuador",
-      "lat": -1.4941273,
-      "lon": -79.5542485,
-      "time": "2026-09-17T10:54:34Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-      "current": true,
-      "eventid": "1104167",
       "episodeid": "39"
     }
   ],
@@ -23880,9 +23832,6 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
     }
   ],
-  "feed_errors": [
-    "Cyclone geometry YANI-26: The read operation timed out",
-    "Cyclone geometry BERTRAND-27: The read operation timed out"
-  ],
-  "updated": "2026-12-20T00:59:03Z"
+  "feed_errors": [],
+  "updated": "2026-12-20T01:40:12Z"
 }
