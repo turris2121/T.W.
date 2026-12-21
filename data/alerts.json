@@ -28,7 +28,7 @@
       "country": "Italy",
       "lat": 41.3906237,
       "lon": 14.2031994,
-      "time": "2026-12-21T08:33:36Z",
+      "time": "2026-12-21T12:41:01Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -92,7 +92,7 @@
       "country": "Bolivia",
       "lat": -14.0,
       "lon": -65.0,
-      "time": "2026-12-21T08:30:24Z",
+      "time": "2026-12-21T12:40:05Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -911,5 +911,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-21T08:44:11Z"
+  "updated": "2026-12-21T13:41:33Z"
 }
