@@ -910,6 +910,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
     }
   ],
-  "feed_errors": [],
-  "updated": "2026-12-21T13:41:33Z"
+  "feed_errors": [
+    "Volcano reports: HTTP Error 403: Forbidden"
+  ],
+  "updated": "2026-12-21T15:15:03Z"
 }
