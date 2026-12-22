@@ -32,6 +32,22 @@
       "episodeid": "1"
     },
     {
+      "id": "gdacs:FL1104329",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Democratic Republic of Congo",
+      "name": "",
+      "country": "Democratic Republic of Congo",
+      "lat": -4.4556553,
+      "lon": 15.2291133,
+      "time": "2026-12-22T10:04:30Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
+      "current": true,
+      "eventid": "1104329",
+      "episodeid": "1"
+    },
+    {
       "id": "gdacs:EQ1583419",
       "type": "EQ",
       "kind": "Earthquake",
@@ -57,7 +73,7 @@
       "country": "Italy",
       "lat": 44.3996319,
       "lon": 11.247554,
-      "time": "2026-12-22T09:33:55Z",
+      "time": "2026-12-22T10:04:11Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -21932,5 +21948,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-22T09:38:53Z"
+  "updated": "2026-12-22T10:25:39Z"
 }
