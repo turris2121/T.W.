@@ -48,70 +48,6 @@
       "episodeid": "2"
     },
     {
-      "id": "gdacs:FL1104325",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Ecuador, Indonesia",
-      "name": "",
-      "country": "Ecuador, Indonesia",
-      "lat": -4.0035183,
-      "lon": 101.8393474,
-      "time": "2026-12-18T11:35:45Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-      "current": true,
-      "eventid": "1104325",
-      "episodeid": "13"
-    },
-    {
-      "id": "gdacs:FL1104326",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Peru",
-      "name": "",
-      "country": "Peru",
-      "lat": -13.0,
-      "lon": -75.0,
-      "time": "2026-12-18T11:36:17Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-      "current": true,
-      "eventid": "1104326",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104327",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Israel",
-      "name": "",
-      "country": "Israel",
-      "lat": 31.673851,
-      "lon": 34.5752428,
-      "time": "2026-12-18T15:23:01Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
-      "current": true,
-      "eventid": "1104327",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104324",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Bolivia",
-      "name": "",
-      "country": "Bolivia",
-      "lat": -14.0,
-      "lon": -65.0,
-      "time": "2026-12-21T23:30:41Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-      "current": true,
-      "eventid": "1104324",
-      "episodeid": "2"
-    },
-    {
       "id": "gdacs:FL1104311",
       "type": "FL",
       "kind": "Flood",
@@ -158,22 +94,6 @@
       "current": true,
       "eventid": "1104253",
       "episodeid": "152"
-    },
-    {
-      "id": "gdacs:FL1104216",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Brazil",
-      "name": "",
-      "country": "Brazil",
-      "lat": -15.5587854,
-      "lon": -56.2921698,
-      "time": "2026-10-09T06:06:33Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-      "current": true,
-      "eventid": "1104216",
-      "episodeid": "39"
     },
     {
       "id": "gdacs:FL1104167",
@@ -902,5 +822,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-21T23:53:10Z"
+  "updated": "2026-12-22T01:30:25Z"
 }
