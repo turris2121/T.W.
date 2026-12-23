@@ -73,7 +73,7 @@
       "country": "Italy",
       "lat": 44.3996319,
       "lon": 11.247554,
-      "time": "2026-12-23T07:47:05Z",
+      "time": "2026-12-23T09:24:49Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -119,13 +119,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -0.5827529,
-      "lon": 100.6133379,
+      "lat": -7.3032412,
+      "lon": 110.0044145,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "156"
+      "episodeid": "160"
     },
     {
       "id": "gdacs:FL1104167",
@@ -135,13 +135,13 @@
       "title": "Green flood alert in Ecuador",
       "name": "",
       "country": "Ecuador",
-      "lat": -3.4376205,
-      "lon": -79.6283343,
+      "lat": -0.3158526,
+      "lon": -79.2224149,
       "time": "2026-09-17T10:54:34Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
       "current": true,
       "eventid": "1104167",
-      "episodeid": "41"
+      "episodeid": "43"
     }
   ],
   "volcanoes": [
@@ -20086,5 +20086,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-23T09:12:18Z"
+  "updated": "2026-12-23T09:55:42Z"
 }
