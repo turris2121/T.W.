@@ -73,7 +73,7 @@
       "country": "Italy",
       "lat": 44.3996319,
       "lon": 11.247554,
-      "time": "2026-12-23T11:21:21Z",
+      "time": "2026-12-23T13:18:45Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -20086,5 +20086,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-23T11:56:41Z"
+  "updated": "2026-12-23T13:38:34Z"
 }
