@@ -51,38 +51,6 @@
       "episodeid": "5"
     },
     {
-      "id": "gdacs:FL1104311",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Paraguay",
-      "name": "",
-      "country": "Paraguay",
-      "lat": -26.166667,
-      "lon": -56.0,
-      "time": "2026-12-02T08:19:22Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-      "current": true,
-      "eventid": "1104311",
-      "episodeid": "9"
-    },
-    {
-      "id": "gdacs:FL1104305",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Argentina",
-      "name": "",
-      "country": "Argentina",
-      "lat": -34.4599649,
-      "lon": -58.5390452,
-      "time": "2026-11-29T09:07:43Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-      "current": true,
-      "eventid": "1104305",
-      "episodeid": "9"
-    },
-    {
       "id": "gdacs:FL1104253",
       "type": "FL",
       "kind": "Flood",
@@ -17223,5 +17191,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-23T23:50:00Z"
+  "updated": "2026-12-24T03:44:20Z"
 }
