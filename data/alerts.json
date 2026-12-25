@@ -35,22 +35,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104330",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in South Africa",
-      "name": "",
-      "country": "South Africa",
-      "lat": -29.8644763,
-      "lon": 31.0061152,
-      "time": "2026-12-24T08:28:31Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
-      "current": true,
-      "eventid": "1104330",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:FL1104328",
       "type": "FL",
       "kind": "Flood",
@@ -60,7 +44,7 @@
       "country": "Italy",
       "lat": 44.3996319,
       "lon": 11.247554,
-      "time": "2026-12-24T12:36:49Z",
+      "time": "2026-12-24T23:29:52Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -92,7 +76,7 @@
       "country": "Bolivia",
       "lat": -10.9690231,
       "lon": -66.8159059,
-      "time": "2026-12-24T12:34:57Z",
+      "time": "2026-12-24T23:27:46Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -113,22 +97,6 @@
       "current": true,
       "eventid": "1104253",
       "episodeid": "170"
-    },
-    {
-      "id": "gdacs:FL1104167",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Ecuador",
-      "name": "",
-      "country": "Ecuador",
-      "lat": -0.3158526,
-      "lon": -79.2224149,
-      "time": "2026-09-17T10:54:34Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
-      "current": true,
-      "eventid": "1104167",
-      "episodeid": "43"
     }
   ],
   "volcanoes": [
@@ -12709,5 +12677,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-24T22:07:37Z"
+  "updated": "2026-12-25T02:27:42Z"
 }
