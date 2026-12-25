@@ -1,6 +1,19 @@
 {
   "official_tsunami": [],
-  "tsunami_info": [],
+  "tsunami_info": [
+    {
+      "id": "noaa:urn:uuid:d8b983ae-f495-49e2-a49f-2c6423e1fbc9:Tsunami Information Statement Number 1",
+      "center": "NTWC (US National Tsunami Warning Center)",
+      "bulletin": "Tsunami Information Statement Number 1",
+      "category": "Information",
+      "region": "20 miles E of Yakutat, Alaska",
+      "mag": 4.1,
+      "lat": 59.6,
+      "lon": -139.1,
+      "time": "2026-12-25T15:58:29Z",
+      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/25/tqlyja/1/WEAK53/WEAK53.txt"
+    }
+  ],
   "gdacs": [
     {
       "id": "gdacs:TC1001357",
@@ -44,7 +57,7 @@
       "country": "Italy",
       "lat": 44.3996319,
       "lon": 11.247554,
-      "time": "2026-12-25T08:04:32Z",
+      "time": "2026-12-25T11:37:21Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
       "current": true,
       "eventid": "1104328",
@@ -76,7 +89,7 @@
       "country": "Bolivia",
       "lat": -10.9690231,
       "lon": -66.8159059,
-      "time": "2026-12-25T08:02:43Z",
+      "time": "2026-12-25T11:35:19Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -8802,5 +8815,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-25T09:18:36Z"
+  "updated": "2026-12-25T16:39:25Z"
 }
