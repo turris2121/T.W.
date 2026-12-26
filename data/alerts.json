@@ -32,38 +32,6 @@
       "episodeid": "7"
     },
     {
-      "id": "gdacs:FL1104329",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Democratic Republic of Congo",
-      "name": "",
-      "country": "Democratic Republic of Congo",
-      "lat": -4.4556553,
-      "lon": 15.2291133,
-      "time": "2026-12-22T10:04:30Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
-      "current": true,
-      "eventid": "1104329",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104328",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Italy",
-      "name": "",
-      "country": "Italy",
-      "lat": 44.3996319,
-      "lon": 11.247554,
-      "time": "2026-12-25T11:37:21Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-      "current": true,
-      "eventid": "1104328",
-      "episodeid": "5"
-    },
-    {
       "id": "gdacs:FL1104326",
       "type": "FL",
       "kind": "Flood",
@@ -89,7 +57,7 @@
       "country": "Bolivia",
       "lat": -10.9690231,
       "lon": -66.8159059,
-      "time": "2026-12-25T11:35:19Z",
+      "time": "2026-12-25T23:27:34Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -8815,5 +8783,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-25T16:39:25Z"
+  "updated": "2026-12-26T01:39:09Z"
 }
