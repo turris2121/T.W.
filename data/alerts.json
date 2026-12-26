@@ -16,6 +16,22 @@
   ],
   "gdacs": [
     {
+      "id": "gdacs:EQ1584449",
+      "type": "EQ",
+      "kind": "Earthquake",
+      "level": "Orange",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "name": "",
+      "country": "China",
+      "lat": 29.0843,
+      "lon": 105.6369,
+      "time": "2026-12-26T09:18:16Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+      "current": true,
+      "eventid": "1584449",
+      "episodeid": "1754545"
+    },
+    {
       "id": "gdacs:TC1001357",
       "type": "TC",
       "kind": "Tropical cyclone",
@@ -8783,5 +8799,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-26T07:47:55Z"
+  "updated": "2026-12-26T14:27:53Z"
 }
