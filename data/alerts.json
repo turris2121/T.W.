@@ -78,6 +78,22 @@
       "current": true,
       "eventid": "1104253",
       "episodeid": "177"
+    },
+    {
+      "id": "gdacs:FL1104167",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Ecuador",
+      "name": "",
+      "country": "Ecuador",
+      "lat": 0.9668153,
+      "lon": -79.6523847,
+      "time": "2026-09-17T10:54:34Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104167",
+      "current": true,
+      "eventid": "1104167",
+      "episodeid": "45"
     }
   ],
   "volcanoes": [
@@ -8767,5 +8783,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-27T01:53:24Z"
+  "updated": "2026-12-27T14:52:31Z"
 }
