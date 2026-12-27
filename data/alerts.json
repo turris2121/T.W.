@@ -48,38 +48,6 @@
       "episodeid": "7"
     },
     {
-      "id": "gdacs:FL1104326",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Peru",
-      "name": "",
-      "country": "Peru",
-      "lat": -15.8222743,
-      "lon": -70.0295922,
-      "time": "2026-12-18T11:36:17Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-      "current": true,
-      "eventid": "1104326",
-      "episodeid": "2"
-    },
-    {
-      "id": "gdacs:FL1104324",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Bolivia",
-      "name": "",
-      "country": "Bolivia",
-      "lat": -10.9690231,
-      "lon": -66.8159059,
-      "time": "2026-12-26T07:01:16Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-      "current": true,
-      "eventid": "1104324",
-      "episodeid": "3"
-    },
-    {
       "id": "gdacs:FL1104290",
       "type": "FL",
       "kind": "Flood",
@@ -8799,5 +8767,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-26T14:27:53Z"
+  "updated": "2026-12-27T01:53:24Z"
 }
