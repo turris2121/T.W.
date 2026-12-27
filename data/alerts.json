@@ -1,19 +1,6 @@
 {
   "official_tsunami": [],
-  "tsunami_info": [
-    {
-      "id": "noaa:urn:uuid:d8b983ae-f495-49e2-a49f-2c6423e1fbc9:Tsunami Information Statement Number 1",
-      "center": "NTWC (US National Tsunami Warning Center)",
-      "bulletin": "Tsunami Information Statement Number 1",
-      "category": "Information",
-      "region": "20 miles E of Yakutat, Alaska",
-      "mag": 4.1,
-      "lat": 59.6,
-      "lon": -139.1,
-      "time": "2026-12-25T15:58:29Z",
-      "url": "https://www.tsunami.gov/events/PAAQ/2026/12/25/tqlyja/1/WEAK53/WEAK53.txt"
-    }
-  ],
+  "tsunami_info": [],
   "gdacs": [
     {
       "id": "gdacs:EQ1584449",
@@ -8783,5 +8770,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-27T14:52:31Z"
+  "updated": "2026-12-27T19:14:24Z"
 }
