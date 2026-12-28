@@ -35,22 +35,6 @@
       "episodeid": "7"
     },
     {
-      "id": "gdacs:FL1104290",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in United States",
-      "name": "",
-      "country": "United States",
-      "lat": 30.6102718,
-      "lon": -88.1915442,
-      "time": "2026-11-20T09:07:26Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-      "current": true,
-      "eventid": "1104290",
-      "episodeid": "13"
-    },
-    {
       "id": "gdacs:FL1104253",
       "type": "FL",
       "kind": "Flood",
@@ -8770,5 +8754,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-27T19:14:24Z"
+  "updated": "2026-12-28T02:27:14Z"
 }
