@@ -154,13 +154,13 @@
       "title": "Green flood alert in Bolivia",
       "name": "",
       "country": "Bolivia",
-      "lat": -16.9932247,
-      "lon": -64.947181,
-      "time": "2026-12-29T09:30:00Z",
+      "lat": -21.5339671,
+      "lon": -64.7340625,
+      "time": "2026-12-29T15:30:07Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
-      "episodeid": "6"
+      "episodeid": "7"
     },
     {
       "id": "gdacs:FL1104305",
@@ -186,13 +186,13 @@
       "title": "Green flood alert in United States",
       "name": "",
       "country": "United States",
-      "lat": 41.4915013,
-      "lon": -72.1237666,
+      "lat": 38.9380076,
+      "lon": -77.2646608,
       "time": "2026-11-20T09:07:26Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
       "current": true,
       "eventid": "1104290",
-      "episodeid": "21"
+      "episodeid": "22"
     },
     {
       "id": "gdacs:FL1104253",
@@ -832,5 +832,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-29T10:58:00Z"
+  "updated": "2026-12-29T18:29:29Z"
 }
