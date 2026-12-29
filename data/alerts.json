@@ -156,7 +156,7 @@
       "country": "Bolivia",
       "lat": -16.9932247,
       "lon": -64.947181,
-      "time": "2026-12-28T15:30:25Z",
+      "time": "2026-12-28T23:24:55Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -8610,17 +8610,6 @@
       "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
     },
     {
-      "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
-      "source": "CDC",
-      "level": 1,
-      "title": "Level 1 - Ebola Bundibugyo Virus Disease in Kenya",
-      "subject": "Ebola Bundibugyo Virus Disease in Kenya",
-      "global": false,
-      "summary": "The Kenyan Ministry of Health has confirmed an imported case, as well as other linked cases, of Ebola disease caused by Bundibugyo virus in Nairobi, Kenya.",
-      "time": "2026-10-19T04:00:00Z",
-      "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
-    },
-    {
       "id": "cdc:https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia",
       "source": "CDC",
       "level": 2,
@@ -8919,5 +8908,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-28T20:44:08Z"
+  "updated": "2026-12-29T03:14:30Z"
 }
