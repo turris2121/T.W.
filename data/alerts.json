@@ -99,22 +99,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104335",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Canada",
-      "name": "",
-      "country": "Canada",
-      "lat": 47.0025,
-      "lon": -71.194496,
-      "time": "2026-12-28T13:37:06Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
-      "current": true,
-      "eventid": "1104335",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:FL1104331",
       "type": "FL",
       "kind": "Flood",
@@ -832,5 +816,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-29T23:51:42Z"
+  "updated": "2026-12-30T03:48:05Z"
 }
