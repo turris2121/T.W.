@@ -67,6 +67,22 @@
       "episodeid": "2"
     },
     {
+      "id": "gdacs:FL1104326",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Peru",
+      "name": "",
+      "country": "Peru",
+      "lat": -16.6307878,
+      "lon": -72.7124057,
+      "time": "2026-12-18T11:36:17Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+      "current": true,
+      "eventid": "1104326",
+      "episodeid": "5"
+    },
+    {
       "id": "gdacs:FL1104324",
       "type": "FL",
       "kind": "Flood",
@@ -76,7 +92,7 @@
       "country": "Bolivia",
       "lat": -21.5339671,
       "lon": -64.7340625,
-      "time": "2026-12-30T23:28:48Z",
+      "time": "2026-12-31T08:21:31Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -90,13 +106,13 @@
       "title": "Green flood alert in Argentina",
       "name": "",
       "country": "Argentina",
-      "lat": -31.3972539,
-      "lon": -58.0173305,
+      "lat": -31.3954586,
+      "lon": -58.0041179,
       "time": "2026-11-29T09:07:43Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
       "current": true,
       "eventid": "1104305",
-      "episodeid": "11"
+      "episodeid": "12"
     },
     {
       "id": "gdacs:FL1104290",
@@ -106,13 +122,13 @@
       "title": "Green flood alert in United States",
       "name": "",
       "country": "United States",
-      "lat": 42.1389604,
-      "lon": -70.689836,
+      "lat": 38.0339842,
+      "lon": -122.2676656,
       "time": "2026-11-20T09:07:26Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
       "current": true,
       "eventid": "1104290",
-      "episodeid": "23"
+      "episodeid": "24"
     },
     {
       "id": "gdacs:FL1104253",
@@ -122,13 +138,13 @@
       "title": "Green flood alert in Indonesia",
       "name": "",
       "country": "Indonesia",
-      "lat": -0.1547846,
-      "lon": 104.5803745,
+      "lat": -0.1322387,
+      "lon": 111.0968901,
       "time": "2026-10-29T09:29:04Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
       "current": true,
       "eventid": "1104253",
-      "episodeid": "191"
+      "episodeid": "196"
     }
   ],
   "volcanoes": [
@@ -731,5 +747,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-31T04:17:29Z"
+  "updated": "2026-12-31T12:25:25Z"
 }
