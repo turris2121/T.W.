@@ -92,7 +92,7 @@
       "country": "Bolivia",
       "lat": -21.5339671,
       "lon": -64.7340625,
-      "time": "2026-12-31T08:21:31Z",
+      "time": "2026-12-31T12:29:18Z",
       "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
       "current": true,
       "eventid": "1104324",
@@ -747,5 +747,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-31T12:25:25Z"
+  "updated": "2026-12-31T20:01:36Z"
 }
