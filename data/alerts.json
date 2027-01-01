@@ -701,19 +701,10 @@
       "summary": "Since the publication of the previous Disease Outbreak News on 6 November 2026, additional confirmed cases and deaths have been reported in the Democratic Republic of the Congo. While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the country.",
       "time": "2026-11-20T19:00:00Z",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
-    },
-    {
-      "id": "who:2026-DON627",
-      "source": "WHO",
-      "level": null,
-      "title": "Chikungunya virus disease - Switzerland",
-      "subject": "Chikungunya virus disease - Switzerland",
-      "global": false,
-      "summary": "On 4 November 2026, health authorities in the canton of Ticino, Switzerland, in coordination with federal authorities, reported four locally acquired cases of chikungunya virus disease. These are the first reported locally acquired chikungunya cases in Switzerland. The earliest reported symptom onse",
-      "time": "2026-11-17T19:00:00Z",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
     }
   ],
-  "feed_errors": [],
-  "updated": "2027-01-01T08:30:37Z"
+  "feed_errors": [
+    "Volcano reports: HTTP Error 403: Forbidden"
+  ],
+  "updated": "2027-01-01T22:28:30Z"
 }

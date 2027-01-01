@@ -7,7 +7,7 @@
       "from": null,
       "to": null,
       "coastal": false,
-      "updated": "2026-12-25T21:35:02Z",
+      "updated": "2027-01-01T22:28:39Z",
       "errors": [],
       "country": "Spain",
       "region": "Community of Madrid",
@@ -100,14 +100,14 @@
         ]
       },
       "climate": {
-        "window": "25 Dec to 07 Jan",
-        "years": "2006-2025",
+        "window": "01 Jan to 14 Jan",
+        "years": "2007-2026",
         "days_sampled": 280,
-        "avg_max_c": 9.8,
-        "avg_rain_mm": 1.1,
+        "avg_max_c": 9.4,
+        "avg_rain_mm": 1.2,
         "pct_feels_35": 0,
         "pct_feels_41": 0,
-        "pct_rain_20": 0,
+        "pct_rain_20": 1,
         "pct_rain_50": 0,
         "pct_gust_60": 3
       },
@@ -132,9 +132,9 @@
       },
       "cyclones": {
         "radius_km": 200,
-        "years": "1980-2025",
-        "n_years": 46,
-        "window": "25 Dec to 07 Jan",
+        "years": "1980-2026",
+        "n_years": 47,
+        "window": "01 Jan to 14 Jan",
         "storms_within_radius": 0,
         "storms_near_dates": 0,
         "hurricanes_near_dates": 0,
@@ -308,7 +308,7 @@
       "from": null,
       "to": null,
       "coastal": true,
-      "updated": "2026-12-25T21:35:43Z",
+      "updated": "2027-01-01T22:29:19Z",
       "errors": [],
       "country": "Indonesia",
       "region": "Bali",
@@ -407,24 +407,24 @@
         ]
       },
       "climate": {
-        "window": "25 Dec to 07 Jan",
-        "years": "2006-2025",
+        "window": "01 Jan to 14 Jan",
+        "years": "2007-2026",
         "days_sampled": 280,
-        "avg_max_c": 28.4,
-        "avg_rain_mm": 9.7,
-        "pct_feels_35": 35,
+        "avg_max_c": 28.5,
+        "avg_rain_mm": 9.1,
+        "pct_feels_35": 39,
         "pct_feels_41": 0,
         "pct_rain_20": 10,
-        "pct_rain_50": 1,
+        "pct_rain_50": 2,
         "pct_gust_60": 2
       },
       "quakes": {
         "since": 1976,
         "m6_300km": 24,
         "m7_1000km": 14,
-        "p_year_m6_300km": 38.1,
-        "p_trip_m6_300km": 1.82,
-        "p_trip_m7_1000km": 1.07,
+        "p_year_m6_300km": 37.5,
+        "p_trip_m6_300km": 1.79,
+        "p_trip_m7_1000km": 1.05,
         "trip_days": 14
       },
       "tsunamis": {
@@ -439,9 +439,9 @@
       },
       "cyclones": {
         "radius_km": 200,
-        "years": "1980-2025",
-        "n_years": 46,
-        "window": "25 Dec to 07 Jan",
+        "years": "1980-2026",
+        "n_years": 47,
+        "window": "01 Jan to 14 Jan",
         "storms_within_radius": 2,
         "storms_near_dates": 0,
         "hurricanes_near_dates": 0,
@@ -455,7 +455,7 @@
           "Apr"
         ],
         "trip_in_season": true,
-        "storms_500km_total": 19
+        "storms_500km_total": 20
       },
       "tornadoes": null
     }
