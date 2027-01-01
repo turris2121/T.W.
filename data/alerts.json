@@ -51,22 +51,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104331",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Malaysia",
-      "name": "",
-      "country": "Malaysia",
-      "lat": 1.7009289,
-      "lon": 109.8613429,
-      "time": "2026-12-28T12:38:00Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
-      "current": true,
-      "eventid": "1104331",
-      "episodeid": "2"
-    },
-    {
       "id": "gdacs:FL1104326",
       "type": "FL",
       "kind": "Flood",
@@ -81,38 +65,6 @@
       "current": true,
       "eventid": "1104326",
       "episodeid": "5"
-    },
-    {
-      "id": "gdacs:FL1104324",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Bolivia",
-      "name": "",
-      "country": "Bolivia",
-      "lat": -21.5339671,
-      "lon": -64.7340625,
-      "time": "2026-12-31T12:29:18Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-      "current": true,
-      "eventid": "1104324",
-      "episodeid": "7"
-    },
-    {
-      "id": "gdacs:FL1104305",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Argentina",
-      "name": "",
-      "country": "Argentina",
-      "lat": -31.3954586,
-      "lon": -58.0041179,
-      "time": "2026-11-29T09:07:43Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-      "current": true,
-      "eventid": "1104305",
-      "episodeid": "12"
     },
     {
       "id": "gdacs:FL1104290",
@@ -747,5 +699,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2026-12-31T20:01:36Z"
+  "updated": "2027-01-01T01:18:18Z"
 }
