@@ -67,6 +67,22 @@
       "episodeid": "5"
     },
     {
+      "id": "gdacs:FL1104305",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Argentina",
+      "name": "",
+      "country": "Argentina",
+      "lat": -31.4166867,
+      "lon": -64.1834193,
+      "time": "2026-11-29T09:07:43Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+      "current": true,
+      "eventid": "1104305",
+      "episodeid": "13"
+    },
+    {
       "id": "gdacs:FL1104290",
       "type": "FL",
       "kind": "Flood",
@@ -699,5 +715,5 @@
     }
   ],
   "feed_errors": [],
-  "updated": "2027-01-01T01:18:18Z"
+  "updated": "2027-01-01T08:30:37Z"
 }
