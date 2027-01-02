@@ -19,38 +19,6 @@
       "episodeid": "1"
     },
     {
-      "id": "gdacs:FL1104332",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Brazil",
-      "name": "",
-      "country": "Brazil",
-      "lat": -23.5506507,
-      "lon": -46.6333824,
-      "time": "2026-12-28T13:06:12Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
-      "current": true,
-      "eventid": "1104332",
-      "episodeid": "1"
-    },
-    {
-      "id": "gdacs:FL1104340",
-      "type": "FL",
-      "kind": "Flood",
-      "level": "Green",
-      "title": "Green flood alert in Türkiye",
-      "name": "",
-      "country": "Türkiye",
-      "lat": 36.9279654,
-      "lon": 30.7276865,
-      "time": "2026-12-29T08:26:48Z",
-      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
-      "current": true,
-      "eventid": "1104340",
-      "episodeid": "1"
-    },
-    {
       "id": "gdacs:FL1104326",
       "type": "FL",
       "kind": "Flood",
@@ -706,5 +674,5 @@
   "feed_errors": [
     "Volcano reports: HTTP Error 403: Forbidden"
   ],
-  "updated": "2027-01-01T22:28:30Z"
+  "updated": "2027-01-02T02:48:50Z"
 }
