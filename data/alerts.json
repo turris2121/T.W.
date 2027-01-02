@@ -35,6 +35,22 @@
       "episodeid": "5"
     },
     {
+      "id": "gdacs:FL1104324",
+      "type": "FL",
+      "kind": "Flood",
+      "level": "Green",
+      "title": "Green flood alert in Bolivia",
+      "name": "",
+      "country": "Bolivia",
+      "lat": -19.6383679,
+      "lon": -65.2751332,
+      "time": "2027-01-02T09:29:01Z",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+      "current": true,
+      "eventid": "1104324",
+      "episodeid": "8"
+    },
+    {
       "id": "gdacs:FL1104305",
       "type": "FL",
       "kind": "Flood",
@@ -674,5 +690,5 @@
   "feed_errors": [
     "Volcano reports: HTTP Error 403: Forbidden"
   ],
-  "updated": "2027-01-02T02:48:50Z"
+  "updated": "2027-01-02T09:38:49Z"
 }
